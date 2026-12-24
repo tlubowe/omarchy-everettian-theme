@@ -10,7 +10,7 @@ A dark Omarchy theme with a near-black violet background, periwinkle accents and
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the four wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the six wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 ## Night Bay
 
@@ -20,14 +20,14 @@ Run `omarchy theme bg next` to cycle through the four wallpapers. To return to t
 
 Both editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
 
-## Optional 5K wallpapers
+## 5K wallpapers and artist credits
 
-These links lead to the original listings. The artwork stays with its creators and is outside the theme’s MIT license.
+Both 5120×2880 wallpapers are credited below. Rights remain with the respective creators. The theme’s MIT license excludes these works. No separate redistribution license has been verified.
 
-- [Nightfall Drive Cyberpunk Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) by James Qiu
-- [Lucy Cyberpunk Edgerunners White and Dangerous](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) by [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/)
+- [Porsche wallpaper](backgrounds/4-nightfall-porsche.jpg) · [Nightfall Drive Cyberpunk Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) by James Qiu
+- [Lucy wallpaper](backgrounds/5-lucy-edgerunners.jpg) · [Lucy Cyberpunk Edgerunners White and Dangerous](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) by [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/)
 
-To use a downloaded wallpaper, save it in `~/.config/omarchy/backgrounds/everettian/` and run `omarchy theme bg next`.
+The Porsche wallpaper is a 16:9 version of James Qiu’s artwork.
 
 ## Palette
 
