@@ -20,6 +20,12 @@ Run `omarchy theme bg next` to cycle through the six wallpapers. To return to th
 
 Both editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
 
+tlubowe licenses both editions of *Everettian Night Bay* under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This license applies only to the desktop and ultrawide Night Bay wallpapers.
+
+When sharing either edition, credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
+
+> [Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## 5K wallpapers and artist credits
 
 Both 5120×2880 wallpapers are credited below. Rights remain with the respective creators. The theme’s MIT license excludes these works. No separate redistribution license has been verified.
