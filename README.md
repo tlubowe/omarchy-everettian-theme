@@ -1,6 +1,6 @@
 # Everettian
 
-A dark Omarchy theme with a near-black violet background, periwinkle accents and mint highlights. Two photographs from the International Space Station follow the lights of Japan from Tokyo Bay to Osaka.
+A dark Omarchy theme with a near-black violet background, periwinkle accents and mint highlights. Night Bay pairs the Everettian pixel wordmark with a violet shoreline. Two photographs from the International Space Station follow the lights of Japan from Tokyo Bay to Osaka.
 
 ![Everettian in Foot and Neovim above Tokyo Bay](preview.png)
 
@@ -10,7 +10,24 @@ A dark Omarchy theme with a near-black violet background, periwinkle accents and
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to switch photographs. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the four wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+
+## Night Bay
+
+![Everettian Night Bay with a pixel skyline reflected in the water](backgrounds/3-night-bay-ultrawide.png)
+
+[Desktop · 1920×1200](backgrounds/0-night-bay.png) · [Ultrawide · 3440×1440](backgrounds/3-night-bay-ultrawide.png)
+
+Both editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
+
+## Optional 5K wallpapers
+
+These links lead to the original listings. The artwork stays with its creators and is outside the theme’s MIT license.
+
+- [Nightfall Drive Cyberpunk Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) by James Qiu
+- [Lucy Cyberpunk Edgerunners White and Dangerous](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) by [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/)
+
+To use a downloaded wallpaper, save it in `~/.config/omarchy/backgrounds/everettian/` and run `omarchy theme bg next`.
 
 ## Palette
 
