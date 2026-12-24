@@ -30,8 +30,10 @@ When sharing either edition, credit tlubowe, link to the license and indicate an
 
 Both 5120×2880 wallpapers are credited below. Rights remain with the respective creators. The theme’s MIT license excludes these works. No separate redistribution license has been verified.
 
-- [Porsche wallpaper](backgrounds/4-nightfall-porsche.jpg) · [Nightfall Drive Cyberpunk Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) by James Qiu
-- [Lucy wallpaper](backgrounds/5-lucy-edgerunners.jpg) · [Lucy Cyberpunk Edgerunners White and Dangerous](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) by [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/)
+| Artwork | Artist | Source |
+| --- | --- | --- |
+| [Nightfall Drive Cyberpunk Porsche](backgrounds/4-nightfall-porsche.jpg) | [James Qiu](https://www.behance.net/93956765293d4) | [HDQwalls · Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) |
+| [Lucy Cyberpunk Edgerunners White and Dangerous](backgrounds/5-lucy-edgerunners.jpg) | [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/) | [HDQwalls · Lucy](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) |
 
 The Porsche wallpaper is a 16:9 version of James Qiu’s artwork.
 
