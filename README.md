@@ -21,9 +21,9 @@ Run `omarchy theme bg next` to cycle through the seven wallpapers. To return to 
 The desktop and ultrawide editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
 The AI-generated portrait adaptation keeps the full Everettian wordmark and shoreline in view on the Galaxy Z Fold8 cover screen.
 
-tlubowe licenses the desktop and ultrawide editions of *Everettian Night Bay* under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This license applies only to the desktop and ultrawide Night Bay wallpapers.
+tlubowe licenses the desktop, ultrawide and Galaxy Z Fold8 cover editions of *Everettian Night Bay* under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This license applies only to these three Night Bay wallpapers.
 
-When sharing either edition, credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
+When sharing any of the three editions, credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
 
 > [Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
