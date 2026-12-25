@@ -10,17 +10,18 @@ A dark Omarchy theme with a near-black violet background, periwinkle accents and
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the six wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the seven wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 ## Night Bay
 
 ![Everettian Night Bay with a pixel skyline reflected in the water](backgrounds/3-night-bay-ultrawide.png)
 
-[Desktop · 1920×1200](backgrounds/0-night-bay.png) · [Ultrawide · 3440×1440](backgrounds/3-night-bay-ultrawide.png)
+[Desktop · 1920×1200](backgrounds/0-night-bay.png) · [Ultrawide · 3440×1440](backgrounds/3-night-bay-ultrawide.png) · [Galaxy Z Fold8 cover · 997×1577](backgrounds/6-night-bay-fold8-cover.png)
 
-Both editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
+The desktop and ultrawide editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
+The AI-generated portrait adaptation keeps the full Everettian wordmark and shoreline in view on the Galaxy Z Fold8 cover screen.
 
-tlubowe licenses both editions of *Everettian Night Bay* under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This license applies only to the desktop and ultrawide Night Bay wallpapers.
+tlubowe licenses the desktop and ultrawide editions of *Everettian Night Bay* under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This license applies only to the desktop and ultrawide Night Bay wallpapers.
 
 When sharing either edition, credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
 
