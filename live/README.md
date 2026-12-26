@@ -1,0 +1,38 @@
+# Everettian · Night Bay in motion
+
+Copy [wallpaper-everettian.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/wallpaper-everettian.owl) to `~/.config/omalauncher/widgets/`. Open **Settings → Style → Wallpaper** in Omalauncher, select Home or Lock screen, and choose **Everettian Night Bay**. Use the button below the pictures if Android asks you to enable the launcher wallpaper. The shader requires Owl 32 and Android 13 or later.
+
+The live version uses the cover artwork for narrow screens and the open artwork for wider screens. Battery saver freezes the animation. Meteor passes vary and the lettering briefly slips once per 48-second cycle. To disable the glitch, replace “float tick = floor((mod(time,48.)-19.-seed(cycle)*21.)*20.);” with “float tick = -1.;” in the owl file.
+
+## Video files
+
+All are silent H.264 loops at 20 fps. The 36-second versions have three meteor passes and one split-second glitch near 21 seconds. The 14-second versions have two passes and one glitch near 7 seconds.
+
+| Video | Size | Use |
+| --- | --- | --- |
+| [Desktop.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Desktop.mp4) | 1920 × 1200 | Standard screen |
+| [Ultrawide.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Ultrawide.mp4) | 3440 × 1440 | Wide monitor |
+| [Cover.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Cover.mp4) | 996 × 1576 | Phone cover |
+| [Unfolded.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Unfolded.mp4) | 1448 × 1086 | Open Fold in landscape |
+| [Cover-14s.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Cover-14s.mp4) | 996 × 1576 | Short cover clip |
+| [Unfolded-14s.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Unfolded-14s.mp4) | 1448 × 1918 | Open Fold upright |
+
+For a phone video picker, open the matching 14-second clip in Gallery and look for Set as wallpaper in the menu. Available destinations vary by device. Use the Owl version for automatic switching.
+
+## Desktop
+
+Open the `live` folder in the downloaded theme. In a video wallpaper player, import the matching MP4, choose loop, and use fit to preserve the whole artwork. On a compatible Wayland desktop with [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run from this folder
+
+    bash play.sh Desktop
+
+or, to target one monitor, replace DP-1 with its output name
+
+    bash play.sh Ultrawide DP-1
+
+Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings alone. If another wallpaper program covers it, pause that program first.
+
+## Credits and license
+
+[Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers all six MP4s and the complete Omalauncher wallpaper, including the cover and unfolded artwork. The playback helper and documentation use the [MIT license](../LICENSE).
+
+The animations adapt the AI-assisted Night Bay artwork with passing meteors, twinkling stars, moving reflections, framing adjustments and a brief glitch in the lettering. When sharing, credit tlubowe, link to the license and indicate any changes.
