@@ -10,7 +10,28 @@ A dark Omarchy theme with a near-black violet background, periwinkle accents and
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the seven wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the eleven wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+
+## Dusk
+
+![Chongqing’s elevated train and Medellín’s gondolas at sunset](live/Dusk.jpg)
+
+In Chongqing, a train glides into an apartment tower as sunset ripples across the river. In Medellín, gondolas cross the valley above swaying palm fronds. Each scene has its own brief wordmark glitch.
+
+| Scene | Desktop · 1920×1200 | Ultrawide · 3440×1440 |
+| --- | --- | --- |
+| Chongqing | [PNG](backgrounds/7-dusk-chongqing.png) · [MP4](live/Chongqing.mp4) | [PNG](backgrounds/8-dusk-chongqing-wide.png) · [MP4](live/Chongqing-Wide.mp4) |
+| Medellín | [PNG](backgrounds/9-dusk-medellin.png) · [MP4](live/Medellin.mp4) | [PNG](backgrounds/10-dusk-medellin-wide.png) · [MP4](live/Medellin-Wide.mp4) |
+
+The [24-second loops](live/README.md#dusk) combine AI-assisted city illustrations with programmed animation. Both scenes adapt the [Night Bay](#night-bay) wordmark by tlubowe.
+
+### Dusk license
+
+tlubowe licenses the four Dusk PNG wallpapers, four MP4 loops and [collection preview](live/Dusk.jpg) under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+
+You may share and adapt these works, including commercially. Credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
+
+> [Everettian Dusk](https://github.com/tlubowe/omarchy-everettian-theme#dusk) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Night Bay
 

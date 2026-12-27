@@ -1,10 +1,23 @@
-# Everettian · Night Bay in motion
+# Everettian · Live wallpapers
+
+## Dusk
+
+The four silent Dusk loops run for 24 seconds at 20 fps. [Preview both cities and download the stills](../README.md#dusk).
+
+| Scene | Desktop · 1920×1200 | Ultrawide · 3440×1440 |
+| --- | --- | --- |
+| Chongqing | [Chongqing.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Chongqing.mp4) | [Chongqing-Wide.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Chongqing-Wide.mp4) |
+| Medellín | [Medellin.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Medellin.mp4) | [Medellin-Wide.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Medellin-Wide.mp4) |
+
+From this folder, use the [desktop helper](#desktop) with the filename without its extension. For example, run `bash play.sh Chongqing` or `bash play.sh Medellin-Wide DP-1`.
+
+## Night Bay
 
 Copy [wallpaper-everettian.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/wallpaper-everettian.owl) to `~/.config/omalauncher/widgets/`. Open **Settings → Style → Wallpaper** in Omalauncher, select Home or Lock screen, and choose **Everettian Night Bay**. Use the button below the pictures if Android asks you to enable the launcher wallpaper. The shader requires Owl 32 and Android 13 or later.
 
 The live version uses the cover artwork for narrow screens and the open artwork for wider screens. Battery saver freezes the animation. Meteor passes vary and the lettering briefly slips once per 48-second cycle. To disable the glitch, replace “float tick = floor((mod(time,48.)-19.-seed(cycle)*21.)*20.);” with “float tick = -1.;” in the owl file.
 
-## Video files
+### Night Bay video files
 
 All are silent H.264 loops at 20 fps. The 36-second versions have three meteor passes and one split-second glitch near 21 seconds. The 14-second versions have two passes and one glitch near 7 seconds.
 
@@ -33,6 +46,8 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers all six MP4s and the complete Omalauncher wallpaper, including the cover and unfolded artwork. The playback helper and documentation use the [MIT license](../LICENSE).
+[Everettian Dusk](../README.md#dusk-license) by [tlubowe](https://github.com/tlubowe) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers the Chongqing and Medellín videos in both sizes, the matching stills and the preview. Credit tlubowe, link to the license and indicate any changes.
+
+[Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers the six Night Bay MP4s and the complete Omalauncher wallpaper, including the cover and unfolded artwork. The playback helper and documentation use the [MIT license](../LICENSE).
 
 The animations adapt the AI-assisted Night Bay artwork with passing meteors, twinkling stars, moving reflections, framing adjustments and a brief glitch in the lettering. When sharing, credit tlubowe, link to the license and indicate any changes.
