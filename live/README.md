@@ -59,8 +59,8 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[Everettian Dusk](../README.md#dusk-license) by [tlubowe](https://github.com/tlubowe) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers the Chongqing and Medellín videos in both sizes, the matching stills and the preview. Credit tlubowe, link to the license and indicate any changes.
+[tlubowe](https://github.com/tlubowe) licenses all 12 MP4 loops, the [Dusk preview](Dusk.jpg) and the complete [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
-[Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers the six Night Bay MP4s and the complete Omalauncher wallpaper, including the cover and unfolded artwork. The playback helper and documentation use the [MIT license](../LICENSE).
+When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
 
-The animations adapt the AI-assisted Night Bay artwork with passing meteors, twinkling stars, moving reflections, framing adjustments and a brief glitch in the lettering. When sharing, credit tlubowe, link to the license and indicate any changes.
+The [playback helper](play.sh) and documentation use the [MIT license](../LICENSE).

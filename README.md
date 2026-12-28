@@ -4,6 +4,8 @@ Everettian is a dark Omarchy theme with a near-black violet background, a periwi
 
 ![Normal and bright terminal colors in a vertical panel over the Sprawl Rain skyline](preview.png)
 
+Custom Everettian artwork by [tlubowe](https://github.com/tlubowe) · [CC BY 4.0 and attribution](#artwork-license)
+
 ## Install
 
 ```sh
@@ -38,14 +40,6 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 
 The [24-second loops](live/README.md#dusk) combine AI-assisted city illustrations with programmed animation. Both scenes adapt the [Night Bay](#night-bay) wordmark by tlubowe.
 
-### Dusk license
-
-tlubowe licenses the four Dusk PNG wallpapers, four MP4 loops and [collection preview](live/Dusk.jpg) under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
-
-You may share and adapt these works, including commercially. Credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
-
-> [Everettian Dusk](https://github.com/tlubowe/omarchy-everettian-theme#dusk) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
 ## Night Bay
 
 ![Everettian Night Bay with a pixel skyline reflected in the water](backgrounds/night-bay-ultrawide.png)
@@ -59,13 +53,25 @@ The AI-generated portrait adaptation keeps the full Everettian wordmark and shor
 
 [Download the live editions and see setup instructions](live/README.md). The six silent video loops and the [Omalauncher wallpaper](live/wallpaper-everettian.owl) add shooting stars, twinkling lights, rippling reflections and a brief glitch in the lettering. The Omalauncher version switches between the Galaxy Z Fold8 cover and unfolded layouts automatically.
 
-### Night Bay license
+<a id="dusk-license"></a>
+<a id="night-bay-license"></a>
 
-tlubowe licenses all *Everettian Night Bay* wallpapers under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. This covers the three static Night Bay wallpapers above, all six videos and the complete Omalauncher wallpaper, including its cover and unfolded artwork.
+## Artwork license
 
-When sharing any edition, credit tlubowe, link to the license and indicate any changes. Suggested credit for an unchanged copy follows.
+[tlubowe](https://github.com/tlubowe) licenses all custom Everettian artwork in this repository, including the pixel wordmark, under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
-> [Everettian Night Bay](https://github.com/tlubowe/omarchy-everettian-theme#night-bay) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+| Collection | Covered works |
+| --- | --- |
+| [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/wallpaper-decloak.owl) |
+| [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
+| [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/wallpaper-everettian.owl) and [Near Shore](live/wallpaper-near-shore.owl) Owl wallpapers |
+| Sprawl Rain | The city artwork and palette composition in the [theme preview](preview.png) |
+
+The license covers each complete Owl wallpaper, including its embedded artwork and animation. You may share and adapt the works, including commercially. Credit tlubowe, link to the source and license, and describe any changes. For example, an unchanged copy of Decloak can use this credit.
+
+> [Everettian Decloak](https://github.com/tlubowe/omarchy-everettian-theme#decloak) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The [MIT license](LICENSE) covers the palette, documentation and [playback helper](live/play.sh). Neither project license covers the [two 5K wallpapers](#5k-wallpapers-and-artist-credits) or the [NASA photographs](#credits-and-reuse).
 
 ## 5K wallpapers and artist credits
 
@@ -93,7 +99,7 @@ The [theme file](colors.toml) sets the background to `#0a0912`, foreground to `#
 
 ## Credits and reuse
 
-The palette and documentation are available under the MIT license. The photographs [Tokyo Bay](backgrounds/tokyo-bay.jpg) and [Japan at Night](backgrounds/japan-at-night.jpg) are courtesy of NASA and are separate from that license. NASA imagery is generally in the public domain in the United States. See [NASA’s media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) for reuse and attribution. NASA does not endorse this project.
+The photographs [Tokyo Bay](backgrounds/tokyo-bay.jpg) and [Japan at Night](backgrounds/japan-at-night.jpg) are courtesy of NASA. NASA imagery is generally in the public domain in the United States. See [NASA’s media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) for reuse and attribution. NASA does not endorse this project.
 
 - [Tokyo Bay, March 15, 2020](https://images.nasa.gov/details/iss062e096115) · NASA / ISS Expedition 62
 - [Tokyo, Nagoya and Osaka, November 8, 2022](https://images.nasa.gov/details/iss068e021122) · NASA / ISS Expedition 68
