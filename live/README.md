@@ -1,5 +1,20 @@
 # Everettian · Live wallpapers
 
+## Farshore Station
+
+[Desktop · 1920×1200](Farshore-Station.mp4) · [Ultrawide · 3440×1440](Farshore-Station-Wide.mp4) · [Preview and matching stills](../README.md#farshore-station)
+
+Both silent H.264 videos loop every 48 seconds at 24 fps. The ultrawide edition keeps the full station ring and the overlook in view.
+
+With [mpvpaper](#desktop) installed, run either command from this folder. Replace `DP-1` with your monitor name or omit it for all outputs.
+
+```sh
+bash play.sh Farshore-Station
+bash play.sh Farshore-Station-Wide DP-1
+```
+
+On Android 13 or later with Owl 32, copy [wallpaper-farshore-station.owl](wallpaper-farshore-station.owl) to `~/.config/omalauncher/widgets/`. In **Settings → Style → Wallpaper**, choose Home or Lock screen and select **Everettian • Farshore Station**. The wallpaper adapts to cover and unfolded screens, runs at 20 fps and pauses in battery saver mode.
+
 ## Sprawl Rain
 
 Download the [desktop MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.mp4) or [ultrawide MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain-Wide.mp4). Both loop for 24 seconds at 20 fps. The ultrawide version crops and scales the desktop scene. [Preview and matching stills](../README.md#sprawl-rain).
@@ -65,7 +80,7 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 14 MP4 loops, the [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 16 MP4 loops, the [Farshore Station](Farshore-Station.jpg), [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Farshore Station](wallpaper-farshore-station.owl), [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
 

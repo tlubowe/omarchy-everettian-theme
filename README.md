@@ -12,9 +12,24 @@ Custom Everettian artwork by [tlubowe](https://github.com/tlubowe) · [CC BY 4.0
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the 15 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the 17 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 If you pinned a wallpaper by filename, drop the leading number and hyphen. For example, `0-night-bay.png` is now [night-bay.png](backgrounds/night-bay.png).
+
+## Farshore Station
+
+![Trains circle the Everettian wordmark above a canal as two people watch from the overlook](live/Farshore-Station.jpg)
+
+Shuttles run along the station wings and pass beneath the main line. Local trains pause where the wings meet the ring, while a smaller loop circles in the distance. Sunlight moves across six skylights as the city turns violet.
+
+| Display | Wallpaper | Video |
+| --- | --- | --- |
+| Desktop · 1920×1200 | [PNG](backgrounds/farshore-station.png) | [MP4](live/Farshore-Station.mp4) |
+| Ultrawide · 3440×1440 | [PNG](backgrounds/farshore-station-wide.png) | [MP4](live/Farshore-Station-Wide.mp4) |
+
+[Set up the 48-second loops or the fold-aware Omalauncher wallpaper](live/README.md#farshore-station).
+
+Farshore Station adapts [tlubowe’s Night Bay lettering](#night-bay), recolored in gold. [tlubowe](https://github.com/tlubowe) licenses the collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Sprawl Rain
 
@@ -81,6 +96,7 @@ The portrait edition keeps the full Everettian wordmark and shoreline in view on
 | --- | --- |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/wallpaper-decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
+| [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/wallpaper-farshore-station.owl) |
 | [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/wallpaper-everettian.owl) and [Near Shore](live/wallpaper-near-shore.owl) Owl wallpapers |
 | [Sprawl Rain](#sprawl-rain) | Both PNGs, both MP4 loops, the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
