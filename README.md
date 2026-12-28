@@ -12,9 +12,24 @@ Custom Everettian artwork by [tlubowe](https://github.com/tlubowe) · [CC BY 4.0
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the 13 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the 15 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 If you pinned a wallpaper by filename, drop the leading number and hyphen. For example, `0-night-bay.png` is now [night-bay.png](backgrounds/night-bay.png).
+
+## Sprawl Rain
+
+![Rain falling over the blue city in The Sprawl](live/Sprawl-Rain.jpg)
+
+Pedestrians pass through the rain as smoke drifts above the city. The Everettian lettering briefly glitches during each silent 24-second loop.
+
+| Display | Wallpaper | Video |
+| --- | --- | --- |
+| Desktop · 1920×1200 | [PNG](backgrounds/sprawl-rain.png) | [MP4](live/Sprawl-Rain.mp4) |
+| Ultrawide · 3440×1440 | [PNG](backgrounds/sprawl-rain-wide.png) | [MP4](live/Sprawl-Rain-Wide.mp4) |
+
+[Download the loops and set up playback](live/README.md#sprawl-rain).
+
+The AI-assisted illustration uses programmed animation and adapts [tlubowe’s Night Bay lettering](#night-bay), resized and recolored under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Decloak
 
@@ -65,7 +80,7 @@ The AI-generated portrait adaptation keeps the full Everettian wordmark and shor
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/wallpaper-decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
 | [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/wallpaper-everettian.owl) and [Near Shore](live/wallpaper-near-shore.owl) Owl wallpapers |
-| Sprawl Rain | The city artwork and palette composition in the [theme preview](preview.png) |
+| [Sprawl Rain](#sprawl-rain) | Both PNGs, both MP4 loops, the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
 The license covers each complete Owl wallpaper, including its embedded artwork and animation. You may share and adapt the works, including commercially. Credit tlubowe, link to the source and license, and describe any changes. For example, an unchanged copy of Decloak can use this credit.
 

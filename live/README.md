@@ -1,5 +1,11 @@
 # Everettian · Live wallpapers
 
+## Sprawl Rain
+
+Download the [desktop MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.mp4) or [ultrawide MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain-Wide.mp4). Both loop for 24 seconds at 20 fps. The ultrawide version crops and scales the desktop scene. [Preview and matching stills](../README.md#sprawl-rain).
+
+With [mpvpaper](#desktop) installed, run `bash play.sh Sprawl-Rain` from this folder or `bash play.sh Sprawl-Rain-Wide DP-1` for a specific monitor.
+
 ## Decloak
 
 Download [Desktop · 1920×1200](Decloak.mp4) or [Ultrawide · 3440×1440](Decloak-Wide.mp4). Both are silent 10-second H.264 loops at 20 fps. [Matching static wallpapers](../README.md#decloak) show the opening frame.
@@ -59,7 +65,7 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 12 MP4 loops, the [Dusk preview](Dusk.jpg) and the complete [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 14 MP4 loops, the [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
 
