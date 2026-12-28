@@ -1,0 +1,60 @@
+wallpaper "Everettian • Decloak" {
+  asset atlas = base64"iVBORw0KGgoAAAANSUhEUgAAAMAAAAAwCAAAAABiJSrCAAABkUlEQVR4nO2Xi5KDIAxF+f+fvjt1RW4eKCq6hU2mRRsgyYEYaUrTCIRkjeyvj+ulMe5KbH5XALwHALdrIoAK0/lZl0W707/gjDtnsWu4x+7mA8DZUHoDWBvVtO8DkC5NajHnalSW6KTZfo8KIOpgxbosaz7AtRIZADCXFgAP+g0AueLzABj9sTgAtUENZgNA1dN2gv0p3QHMsr0C0GD3PoAuT+MBpAcBjgmeBdgpfa5CFs3kbvS1MlqrPmw7ADwAefMUQJoWICQkJGR8wfpd29I0zrWD/6BewrttiMMfcgtgOcb9fpbL5yi+mcwn0HyLdXTuSNygmKLQgM2AGgy2fD3+xUlpkDgI0cuJQ6EqCgXAOjFD+r0BAGyxA9IRA6hVbAZItNoSAOz8BgDHudmmY4qNdBdAJYSeaGgN8nkCkYvZFPhS1q/sQMloXZVERGAftH1iV3CXwWVijrNz4xj5mOSTu9DlgjLCwq+BcsbTIyHez9/5d4RrFQcN8RR/sZgXmqy7A+yAeffnmAd5BkL+q/wAvZegwnDVuJQAAAAASUVORK5CYII="
+  meta { owl: 32; version: "1.0.0"; description: "Mint lettering dissolves into ASCII rain and returns pixel by pixel." }
+  source modes = android.modes
+  background: #140b24
+  fps: modes.saver ? 0 : 24
+  Shader {
+    fill: true
+    fallback: #140b24
+    uniforms: { glyphs: atlas, still: modes.saver ? 1 : 0 }
+    code: """
+      uniform shader glyphs;
+      uniform float still;
+      float noiseAt(float n) { return fract(sin(n*17.43+1.27)*3741.3); }
+      half4 main(float2 p) {
+        float scalePx = max(1.,floor(min(size.x/212.,size.y/175.)));
+        float2 q = floor((p-size*.5)/scalePx)+float2(96.,19.);
+        float t = still>.5 ? 0. : mod(time,10.);
+        float3 bg = float3(.078,.043,.141);
+        float3 mint = float3(.369,.918,.831);
+        float3 c = bg;
+        float col = floor(q.x/3.);
+        float jitter = noiseAt(col);
+        float age = t-2.2-jitter*1.48;
+        float h = noiseAt(q.x+193.*q.y);
+        if(q.x>=0. && q.x<192. && q.y>=0. && q.y<40.) {
+          float ink = glyphs.eval((q+.5)/float2(192.,48.)).r;
+          float reveal = t-7.05-1.64*q.x/192.-.61*h-.32*q.y/40.;
+          float life = age-.013*(39.-q.y)-.17*h;
+          float3 face = mix(float3(.69,.99,.91),mint,smoothstep(0.,19.,q.y));
+          if(q.y>=15.) face = float3(.23,.76,.69);
+          if(q.y>26.) face = float3(.64,.86,.84);
+          if(life<0. || reveal>0.) {
+            float shine = 1.-smoothstep(0.,.21,min(abs(life),abs(reveal)));
+            c=mix(bg,mix(face,float3(.94,1.,1.),shine),ink);
+          } else if(reveal>-.4 && h>.57) {
+            c=mix(bg,float3(.55,.49,.97),ink*h);
+          }
+        }
+        // Each stream starts in the title and accelerates down the display.
+        if(age>0. && age<2.7 && col>=3. && col<61.) {
+          float u=age/2.7;
+          float head=9.+13.*noiseAt(col+78.)+u*u*(size.y*.5/scalePx+175.);
+          float trail=head-q.y;
+          float len=34.+84.*noiseAt(col+29.);
+          if(trail>=0. && trail<len && q.y>1.) {
+            float row=floor(trail/6.);
+            float id=floor(8.*noiseAt(col*71.+row*13.+floor(t*9.)));
+            float2 cell=float2(mod(q.x,3.),mod(-floor(trail),6.));
+            float mark=cell.y<5. ? glyphs.eval((float2(72.+id*6.,40.)+floor(cell)+.5)/float2(192.,48.)).r : 0.;
+            float3 rain=mix(mint,float3(.48,.32,.92),smoothstep(.08,.78,trail/len));
+            if(row==0.) rain=float3(.87,1.,.95);
+            c=mix(c,rain,mark*(1.-trail/len)*smoothstep(0.,.34,age));
+          }
+        }
+        return half4(c,1.);
+      }
+    """
+  }
+}

@@ -1,5 +1,18 @@
 # Everettian · Live wallpapers
 
+## Decloak
+
+Download [Desktop · 1920×1200](Decloak.mp4) or [Ultrawide · 3440×1440](Decloak-Wide.mp4). Both are silent 10-second H.264 loops at 20 fps. [Matching static wallpapers](../README.md#decloak) show the opening frame.
+
+On Wayland with mpvpaper installed, run one of these commands from this folder. Replace `DP-1` with your monitor name or omit it to use all outputs.
+
+```sh
+bash play.sh Decloak
+bash play.sh Decloak-Wide DP-1
+```
+
+On Android 13 or later with Owl 32, copy [wallpaper-decloak.owl](wallpaper-decloak.owl) to `~/.config/omalauncher/widgets/`. In **Settings → Style → Wallpaper**, choose Home or Lock screen and select **Everettian • Decloak**. The shader runs at 24 fps and holds the wordmark still in battery saver mode.
+
 ## Dusk
 
 The four silent Dusk loops run for 24 seconds at 20 fps. [Preview both cities and download the stills](../README.md#dusk).
