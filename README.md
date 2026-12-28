@@ -29,9 +29,11 @@ Pedestrians pass through the rain as smoke drifts above the city. The Everettian
 
 [Download the loops and set up playback](live/README.md#sprawl-rain).
 
-The AI-assisted illustration uses programmed animation and adapts [tlubowe’s Night Bay lettering](#night-bay), resized and recolored under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The animation uses [tlubowe’s Night Bay lettering](#night-bay), resized and recolored under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Decloak
+
+![Mint Everettian wordmark and tagline on a dark background](backgrounds/decloak.png)
 
 The mint Everettian wordmark dissolves into falling ASCII characters and returns pixel by pixel. Each silent loop lasts ten seconds. The stills keep the full wordmark and tagline.
 
@@ -53,7 +55,7 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 | Chongqing | [PNG](backgrounds/dusk-chongqing.png) · [MP4](live/Chongqing.mp4) | [PNG](backgrounds/dusk-chongqing-wide.png) · [MP4](live/Chongqing-Wide.mp4) |
 | Medellín | [PNG](backgrounds/dusk-medellin.png) · [MP4](live/Medellin.mp4) | [PNG](backgrounds/dusk-medellin-wide.png) · [MP4](live/Medellin-Wide.mp4) |
 
-The [24-second loops](live/README.md#dusk) combine AI-assisted city illustrations with programmed animation. Both scenes adapt the [Night Bay](#night-bay) wordmark by tlubowe.
+Both [24-second loops](live/README.md#dusk) adapt the [Night Bay](#night-bay) wordmark by tlubowe.
 
 ## Night Bay
 
@@ -61,8 +63,8 @@ The [24-second loops](live/README.md#dusk) combine AI-assisted city illustration
 
 [Desktop · 1920×1200](backgrounds/night-bay.png) · [Ultrawide · 3440×1440](backgrounds/night-bay-ultrawide.png) · [Galaxy Z Fold8 cover · 997×1577](backgrounds/night-bay-fold8-cover.png)
 
-The desktop and ultrawide editions use tlubowe’s Everettian wordmark with AI-generated scenery. The ultrawide edition extends the shoreline on both sides.
-The AI-generated portrait adaptation keeps the full Everettian wordmark and shoreline in view on the Galaxy Z Fold8 cover screen.
+The desktop and ultrawide editions use tlubowe’s Everettian wordmark. The ultrawide edition extends the shoreline on both sides.
+The portrait edition keeps the full Everettian wordmark and shoreline in view on the Galaxy Z Fold8 cover screen.
 
 ### Live wallpapers
 
