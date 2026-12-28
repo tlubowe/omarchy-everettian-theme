@@ -2,7 +2,7 @@
 
 Everettian is a dark Omarchy theme with a near-black violet background, a periwinkle accent and mint highlights. Sky blue now has its own normal and bright shades, distinct from violet magenta.
 
-![Decloak wordmark above the normal and bright Everettian terminal colors](preview.png)
+![Normal and bright terminal colors in a vertical panel over the Sprawl Rain skyline](preview.png)
 
 ## Install
 
@@ -80,7 +80,7 @@ The Porsche wallpaper is a 16:9 version of James Qiu’s artwork.
 
 ## Palette
 
-The [theme file](colors.toml) sets the background to `#0a0912`, foreground to `#d8d4ec` and accent to `#8b7cf7`. The preview pairs the Decloak still with the terminal colors below.
+The [theme file](colors.toml) sets the background to `#0a0912`, foreground to `#d8d4ec` and accent to `#8b7cf7`. The preview shows the terminal colors over Sprawl Rain, with normal shades on the left and bright shades on the right.
 
 | Color | Normal | Bright |
 | --- | --- | --- |
