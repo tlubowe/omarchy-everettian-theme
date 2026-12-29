@@ -16,55 +16,6 @@ Run `omarchy theme bg next` to cycle through the 19 static wallpapers. To return
 
 If you pinned a wallpaper by filename, drop the leading number and hyphen. For example, `0-night-bay.png` is now [night-bay.png](backgrounds/night-bay.png).
 
-## Seoul
-
-![Blue Everettian lettering above Seoul’s neon skyline and a golden bridge reflected in the Han River](backgrounds/seoul.png)
-
-The sky-blue wordmark breaks into falling pixels, disappears and rebuilds from left to right. Traffic crosses the bridge as gold reflections ripple beneath its piers and mint light stretches across the Han below Lotte World Tower.
-
-| Display | Static | Live |
-| --- | --- | --- |
-| Desktop | [1920×1080 PNG](backgrounds/seoul.png) | [1920×1080 MP4](live/Seoul-Desktop.mp4) |
-| Ultrawide | [3440×1440 PNG](backgrounds/seoul-wide.png) | [3440×1440 MP4](live/Seoul-Ultrawide.mp4) |
-| Fold8 cover | [1248×1972 PNG](mobile/seoul/Seoul-Cover.png) | [1248×1972 MP4](mobile/seoul/Seoul-Cover.mp4) |
-| Fold8 unfolded · portrait | [1848×2448 PNG](mobile/seoul/Seoul-Unfolded.png) | [1386×1836 MP4](mobile/seoul/Seoul-Unfolded.mp4) |
-| Fold8 unfolded · landscape | [2448×1848 PNG](mobile/seoul/Seoul-Wide.png) | [1836×1386 MP4](mobile/seoul/Seoul-Wide.mp4) |
-| Tall phone | [1080×2340 PNG](mobile/seoul/Seoul-Tall.png) | [1080×2340 MP4](mobile/seoul/Seoul-Tall.mp4) |
-
-[Set up the 14-second loops or the fold-aware Omalauncher wallpaper](live/README.md#seoul).
-
-Seoul adapts [Night Bay’s pixel wordmark](#night-bay) in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-## Farshore Station
-
-![Trains circle the Everettian wordmark above a canal as two people watch from the overlook](live/Farshore-Station.jpg)
-
-Shuttles run along the station wings and pass beneath the main line. Local trains pause where the wings meet the ring, while a smaller loop circles in the distance. Sunlight moves across six skylights as the city turns violet.
-
-| Display | Wallpaper | Video |
-| --- | --- | --- |
-| Desktop · 1920×1200 | [PNG](backgrounds/farshore-station.png) | [MP4](live/Farshore-Station.mp4) |
-| Ultrawide · 3440×1440 | [PNG](backgrounds/farshore-station-wide.png) | [MP4](live/Farshore-Station-Wide.mp4) |
-
-[Set up the 48-second loops or the fold-aware Omalauncher wallpaper](live/README.md#farshore-station).
-
-Farshore Station adapts [tlubowe’s Night Bay lettering](#night-bay), recolored in gold. [tlubowe](https://github.com/tlubowe) licenses the collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-## Sprawl Rain
-
-![Rain falling over the blue city in The Sprawl](live/Sprawl-Rain.jpg)
-
-Pedestrians pass through the rain as smoke drifts above the city. The Everettian lettering briefly glitches during each silent 24-second loop.
-
-| Display | Wallpaper | Video |
-| --- | --- | --- |
-| Desktop · 1920×1200 | [PNG](backgrounds/sprawl-rain.png) | [MP4](live/Sprawl-Rain.mp4) |
-| Ultrawide · 3440×1440 | [PNG](backgrounds/sprawl-rain-wide.png) | [MP4](live/Sprawl-Rain-Wide.mp4) |
-
-[Download the loops and set up playback](live/README.md#sprawl-rain).
-
-The animation uses [tlubowe’s Night Bay lettering](#night-bay), resized and recolored under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
 ## Decloak
 
 ![Mint Everettian wordmark and tagline on a dark background](backgrounds/decloak.png)
@@ -91,18 +42,72 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 
 Both [24-second loops](live/README.md#dusk) adapt the [Night Bay](#night-bay) wordmark by tlubowe.
 
+## Farshore Station
+
+![Trains circle the Everettian wordmark above a canal as two people watch from the overlook](live/Farshore-Station.jpg)
+
+Shuttles run along the station wings and pass beneath the main line. Local trains pause where the wings meet the ring, while a smaller loop circles in the distance. Sunlight moves across six skylights as the city turns violet.
+
+| Display | Wallpaper | Video |
+| --- | --- | --- |
+| Desktop · 1920×1200 | [PNG](backgrounds/farshore-station.png) | [MP4](live/Farshore-Station.mp4) |
+| Ultrawide · 3440×1440 | [PNG](backgrounds/farshore-station-wide.png) | [MP4](live/Farshore-Station-Wide.mp4) |
+
+[Set up the 48-second loops or the fold-aware Omalauncher wallpaper](live/README.md#farshore-station).
+
+Farshore Station adapts [tlubowe’s Night Bay lettering](#night-bay), recolored in gold. [tlubowe](https://github.com/tlubowe) licenses the collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Night Bay
 
 ![Everettian Night Bay with a pixel skyline reflected in the water](backgrounds/night-bay-ultrawide.png)
 
-[Desktop · 1920×1200](backgrounds/night-bay.png) · [Ultrawide · 3440×1440](backgrounds/night-bay-ultrawide.png) · [Galaxy Z Fold8 cover · 997×1577](backgrounds/night-bay-fold8-cover.png)
+Shooting stars cross the skyline as city lights ripple in the water. The Everettian lettering briefly glitches once per loop. The ultrawide edition extends the shoreline on both sides, while the Fold8 cover keeps the full wordmark and shoreline in view.
 
-The desktop and ultrawide editions use tlubowe’s Everettian wordmark. The ultrawide edition extends the shoreline on both sides.
-The portrait edition keeps the full Everettian wordmark and shoreline in view on the Galaxy Z Fold8 cover screen.
+| Display | Static PNG | Live MP4 · 36 s | Live MP4 · 14 s |
+| --- | --- | --- | --- |
+| Desktop | [1920×1200](backgrounds/night-bay.png) | [1920×1200](live/Desktop.mp4) | — |
+| Ultrawide | [3440×1440](backgrounds/night-bay-ultrawide.png) | [3440×1440](live/Ultrawide.mp4) | — |
+| Fold8 cover | [997×1577](backgrounds/night-bay-fold8-cover.png) | [996×1576](live/Cover.mp4) | [996×1576](live/Cover-14s.mp4) |
+| Fold8 unfolded · portrait | — | — | [1448×1918](live/Unfolded-14s.mp4) |
+| Fold8 unfolded · landscape | — | [1448×1086](live/Unfolded.mp4) | — |
 
-### Live wallpapers
+<a id="live-wallpapers"></a>
 
-[Download the live editions and see setup instructions](live/README.md). The six silent video loops and the [Omalauncher wallpaper](live/wallpaper-everettian.owl) add shooting stars, twinkling lights, rippling reflections and a brief glitch in the lettering. The Omalauncher version switches between the Galaxy Z Fold8 cover and unfolded layouts automatically.
+[Set up the video loops or Omalauncher wallpaper](live/README.md#night-bay). The [Owl wallpaper](live/wallpaper-everettian.owl) switches automatically between the Galaxy Z Fold8 cover and unfolded layouts.
+
+## Seoul
+
+![Blue Everettian lettering above Seoul’s neon skyline and a golden bridge reflected in the Han River](backgrounds/seoul.png)
+
+The sky-blue wordmark breaks into falling pixels, disappears and rebuilds from left to right. Traffic crosses the bridge as gold reflections ripple beneath its piers and mint light stretches across the Han below Lotte World Tower.
+
+| Display | Static | Live |
+| --- | --- | --- |
+| Desktop | [1920×1080 PNG](backgrounds/seoul.png) | [1920×1080 MP4](live/Seoul-Desktop.mp4) |
+| Ultrawide | [3440×1440 PNG](backgrounds/seoul-wide.png) | [3440×1440 MP4](live/Seoul-Ultrawide.mp4) |
+| Fold8 cover | [1248×1972 PNG](mobile/seoul/Seoul-Cover.png) | [1248×1972 MP4](mobile/seoul/Seoul-Cover.mp4) |
+| Fold8 unfolded · portrait | [1848×2448 PNG](mobile/seoul/Seoul-Unfolded.png) | [1386×1836 MP4](mobile/seoul/Seoul-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [2448×1848 PNG](mobile/seoul/Seoul-Wide.png) | [1836×1386 MP4](mobile/seoul/Seoul-Wide.mp4) |
+| Tall phone | [1080×2340 PNG](mobile/seoul/Seoul-Tall.png) | [1080×2340 MP4](mobile/seoul/Seoul-Tall.mp4) |
+
+[Set up the 14-second loops or the fold-aware Omalauncher wallpaper](live/README.md#seoul).
+
+Seoul adapts [Night Bay’s pixel wordmark](#night-bay) in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Sprawl Rain
+
+![Rain falling over the blue city in The Sprawl](live/Sprawl-Rain.jpg)
+
+Pedestrians pass through the rain as smoke drifts above the city. The Everettian lettering briefly glitches during each silent 24-second loop.
+
+| Display | Wallpaper | Video |
+| --- | --- | --- |
+| Desktop · 1920×1200 | [PNG](backgrounds/sprawl-rain.png) | [MP4](live/Sprawl-Rain.mp4) |
+| Ultrawide · 3440×1440 | [PNG](backgrounds/sprawl-rain-wide.png) | [MP4](live/Sprawl-Rain-Wide.mp4) |
+
+[Download the loops and set up playback](live/README.md#sprawl-rain).
+
+The animation uses [tlubowe’s Night Bay lettering](#night-bay), resized and recolored under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 <a id="dusk-license"></a>
 <a id="night-bay-license"></a>
@@ -113,11 +118,11 @@ The portrait edition keeps the full Everettian wordmark and shoreline in view on
 
 | Collection | Covered works |
 | --- | --- |
-| [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/wallpaper-seoul.owl) |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/wallpaper-decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
 | [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/wallpaper-farshore-station.owl) |
 | [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/wallpaper-everettian.owl) and [Near Shore](live/wallpaper-near-shore.owl) Owl wallpapers |
+| [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/wallpaper-seoul.owl) |
 | [Sprawl Rain](#sprawl-rain) | Both PNGs, both MP4 loops, the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
 The license covers each complete Owl wallpaper, including its embedded artwork and animation. You may share and adapt the works, including commercially. Credit tlubowe, link to the source and license, and describe any changes. For example, an unchanged copy of Decloak can use this credit.
@@ -132,8 +137,8 @@ Both 5120×2880 wallpapers are credited below. Rights remain with the respective
 
 | Artwork | Artist | Source |
 | --- | --- | --- |
-| [Nightfall Drive Cyberpunk Porsche](backgrounds/nightfall-porsche.jpg) | [James Qiu](https://www.behance.net/93956765293d4) | [HDQwalls · Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) |
 | [Lucy Cyberpunk Edgerunners White and Dangerous](backgrounds/lucy-edgerunners.jpg) | [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/) | [HDQwalls · Lucy](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) |
+| [Nightfall Drive Cyberpunk Porsche](backgrounds/nightfall-porsche.jpg) | [James Qiu](https://www.behance.net/93956765293d4) | [HDQwalls · Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) |
 
 The Porsche wallpaper is a 16:9 version of James Qiu’s artwork.
 

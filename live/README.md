@@ -1,41 +1,5 @@
 # Everettian · Live wallpapers
 
-## Seoul
-
-[Preview Seoul and download all six stills and videos](../README.md#seoul). The silent H.264 loops run for 14 seconds at 20 fps.
-
-**Wayland** — With [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run one command from this folder. The first uses all outputs. For ultrawide, replace `DP-1` with your monitor name.
-
-```sh
-bash play.sh Seoul-Desktop
-bash play.sh Seoul-Ultrawide DP-1
-```
-
-**Omalauncher** — On Android 13 or later with Owl 32, save [wallpaper-seoul.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/wallpaper-seoul.owl) in `~/.config/omalauncher/widgets/`. Under **Settings → Style → Wallpaper**, select **Everettian • Seoul** for Home or Lock screen. Confirm in Android if prompted. The scene reframes as you fold or rotate the phone. Battery saver pauses the animation with the wordmark visible.
-
-**Gallery** — For a fixed layout, open the [phone video](../mobile/seoul/) matching your display and choose **Set as wallpaper** if available.
-
-## Farshore Station
-
-[Desktop · 1920×1200](Farshore-Station.mp4) · [Ultrawide · 3440×1440](Farshore-Station-Wide.mp4) · [Preview and matching stills](../README.md#farshore-station)
-
-Both silent H.264 videos loop every 48 seconds at 24 fps. The ultrawide edition keeps the full station ring and the overlook in view.
-
-With [mpvpaper](#desktop) installed, run either command from this folder. Replace `DP-1` with your monitor name or omit it for all outputs.
-
-```sh
-bash play.sh Farshore-Station
-bash play.sh Farshore-Station-Wide DP-1
-```
-
-On Android 13 or later with Owl 32, copy [wallpaper-farshore-station.owl](wallpaper-farshore-station.owl) to `~/.config/omalauncher/widgets/`. In **Settings → Style → Wallpaper**, choose Home or Lock screen and select **Everettian • Farshore Station**. The wallpaper adapts to cover and unfolded screens, runs at 20 fps and pauses in battery saver mode.
-
-## Sprawl Rain
-
-Download the [desktop MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.mp4) or [ultrawide MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain-Wide.mp4). Both loop for 24 seconds at 20 fps. The ultrawide version crops and scales the desktop scene. [Preview and matching stills](../README.md#sprawl-rain).
-
-With [mpvpaper](#desktop) installed, run `bash play.sh Sprawl-Rain` from this folder or `bash play.sh Sprawl-Rain-Wide DP-1` for a specific monitor.
-
 ## Decloak
 
 Download [Desktop · 1920×1200](Decloak.mp4) or [Ultrawide · 3440×1440](Decloak-Wide.mp4). Both are silent 10-second H.264 loops at 20 fps. [Matching static wallpapers](../README.md#decloak) show the opening frame.
@@ -60,6 +24,21 @@ The four silent Dusk loops run for 24 seconds at 20 fps. [Preview both cities an
 
 From this folder, use the [desktop helper](#desktop) with the filename without its extension. For example, run `bash play.sh Chongqing` or `bash play.sh Medellin-Wide DP-1`.
 
+## Farshore Station
+
+[Desktop · 1920×1200](Farshore-Station.mp4) · [Ultrawide · 3440×1440](Farshore-Station-Wide.mp4) · [Preview and matching stills](../README.md#farshore-station)
+
+Both silent H.264 videos loop every 48 seconds at 24 fps. The ultrawide edition keeps the full station ring and the overlook in view.
+
+With [mpvpaper](#desktop) installed, run either command from this folder. Replace `DP-1` with your monitor name or omit it for all outputs.
+
+```sh
+bash play.sh Farshore-Station
+bash play.sh Farshore-Station-Wide DP-1
+```
+
+On Android 13 or later with Owl 32, copy [wallpaper-farshore-station.owl](wallpaper-farshore-station.owl) to `~/.config/omalauncher/widgets/`. In **Settings → Style → Wallpaper**, choose Home or Lock screen and select **Everettian • Farshore Station**. The wallpaper adapts to cover and unfolded screens, runs at 20 fps and pauses in battery saver mode.
+
 ## Night Bay
 
 Copy [wallpaper-everettian.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/wallpaper-everettian.owl) to `~/.config/omalauncher/widgets/`. Open **Settings → Style → Wallpaper** in Omalauncher, select Home or Lock screen, and choose **Everettian Night Bay**. Use the button below the pictures if Android asks you to enable the launcher wallpaper. The shader requires Owl 32 and Android 13 or later.
@@ -80,6 +59,27 @@ All are silent H.264 loops at 20 fps. The 36-second versions have three meteor p
 | [Unfolded-14s.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Unfolded-14s.mp4) | 1448 × 1918 | Open Fold upright |
 
 For a phone video picker, open the matching 14-second clip in Gallery and look for Set as wallpaper in the menu. Available destinations vary by device. Use the Owl version for automatic switching.
+
+## Seoul
+
+[Preview Seoul and download all six stills and videos](../README.md#seoul). The silent H.264 loops run for 14 seconds at 20 fps.
+
+**Wayland** — With [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run one command from this folder. The first uses all outputs. For ultrawide, replace `DP-1` with your monitor name.
+
+```sh
+bash play.sh Seoul-Desktop
+bash play.sh Seoul-Ultrawide DP-1
+```
+
+**Omalauncher** — On Android 13 or later with Owl 32, save [wallpaper-seoul.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/wallpaper-seoul.owl) in `~/.config/omalauncher/widgets/`. Under **Settings → Style → Wallpaper**, select **Everettian • Seoul** for Home or Lock screen. Confirm in Android if prompted. The scene reframes as you fold or rotate the phone. Battery saver pauses the animation with the wordmark visible.
+
+**Gallery** — For a fixed layout, open the [phone video](../mobile/seoul/) matching your display and choose **Set as wallpaper** if available.
+
+## Sprawl Rain
+
+Download the [desktop MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.mp4) or [ultrawide MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain-Wide.mp4). Both loop for 24 seconds at 20 fps. The ultrawide version crops and scales the desktop scene. [Preview and matching stills](../README.md#sprawl-rain).
+
+With [mpvpaper](#desktop) installed, run `bash play.sh Sprawl-Rain` from this folder or `bash play.sh Sprawl-Rain-Wide DP-1` for a specific monitor.
 
 ## Desktop
 
