@@ -1,6 +1,6 @@
 # Everettian
 
-Everettian is a dark Omarchy theme with a near-black violet background, a periwinkle accent and mint highlights. Sky blue now has its own normal and bright shades, distinct from violet magenta.
+Everettian is a dark Omarchy theme with a near-black violet background, a periwinkle accent and mint highlights. Inspired by retrofuturism, cyberpunk, quantum mechanics, and classic science fiction, this theme is named after a fictional megacorp from an alternate future. 
 
 ![Normal and bright terminal colors in a vertical panel over the Sprawl Rain skyline](preview.png)
 
