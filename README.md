@@ -27,7 +27,7 @@ The mint Everettian wordmark dissolves into falling ASCII characters and returns
 | Desktop · 1920×1200 | [PNG](backgrounds/decloak.png) | [MP4](live/Decloak.mp4) |
 | Ultrawide · 3440×1440 | [PNG](backgrounds/decloak-wide.png) | [MP4](live/Decloak-Wide.mp4) |
 
-[Set up Decloak on Wayland or Omalauncher](live/README.md#decloak). The [dynamic Owl wallpaper](live/wallpaper-decloak.owl) adapts to the screen and pauses on battery saver.
+[Set up Decloak on Wayland or Omalauncher](live/README.md#decloak). The [dynamic Owl wallpaper](live/Decloak.owl) adapts to the screen and pauses on battery saver.
 
 ## Dusk
 
@@ -37,8 +37,8 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 
 | Scene | Desktop · 1920×1200 | Ultrawide · 3440×1440 |
 | --- | --- | --- |
-| Chongqing | [PNG](backgrounds/dusk-chongqing.png) · [MP4](live/Chongqing.mp4) | [PNG](backgrounds/dusk-chongqing-wide.png) · [MP4](live/Chongqing-Wide.mp4) |
-| Medellín | [PNG](backgrounds/dusk-medellin.png) · [MP4](live/Medellin.mp4) | [PNG](backgrounds/dusk-medellin-wide.png) · [MP4](live/Medellin-Wide.mp4) |
+| Chongqing | [PNG](backgrounds/dusk-chongqing.png) · [MP4](live/Dusk-Chongqing.mp4) | [PNG](backgrounds/dusk-chongqing-wide.png) · [MP4](live/Dusk-Chongqing-Wide.mp4) |
+| Medellín | [PNG](backgrounds/dusk-medellin.png) · [MP4](live/Dusk-Medellin.mp4) | [PNG](backgrounds/dusk-medellin-wide.png) · [MP4](live/Dusk-Medellin-Wide.mp4) |
 
 Both [24-second loops](live/README.md#dusk) adapt the [Night Bay](#night-bay) wordmark by tlubowe.
 
@@ -65,15 +65,15 @@ Shooting stars cross the skyline as city lights ripple in the water. The Everett
 
 | Display | Static PNG | Live MP4 · 36 s | Live MP4 · 14 s |
 | --- | --- | --- | --- |
-| Desktop | [1920×1200](backgrounds/night-bay.png) | [1920×1200](live/Desktop.mp4) | — |
-| Ultrawide | [3440×1440](backgrounds/night-bay-ultrawide.png) | [3440×1440](live/Ultrawide.mp4) | — |
-| Fold8 cover | [997×1577](backgrounds/night-bay-fold8-cover.png) | [996×1576](live/Cover.mp4) | [996×1576](live/Cover-14s.mp4) |
-| Fold8 unfolded · portrait | — | — | [1448×1918](live/Unfolded-14s.mp4) |
-| Fold8 unfolded · landscape | — | [1448×1086](live/Unfolded.mp4) | — |
+| Desktop | [1920×1200](backgrounds/night-bay.png) | [1920×1200](live/Night-Bay-Desktop.mp4) | — |
+| Ultrawide | [3440×1440](backgrounds/night-bay-ultrawide.png) | [3440×1440](live/Night-Bay-Ultrawide.mp4) | — |
+| Fold8 cover | [997×1577](backgrounds/night-bay-fold8-cover.png) | [996×1576](live/Night-Bay-Cover.mp4) | [996×1576](live/Night-Bay-Cover-14s.mp4) |
+| Fold8 unfolded · portrait | — | — | [1448×1918](live/Night-Bay-Unfolded-14s.mp4) |
+| Fold8 unfolded · landscape | — | [1448×1086](live/Night-Bay-Unfolded.mp4) | — |
 
 <a id="live-wallpapers"></a>
 
-[Set up the video loops or Omalauncher wallpaper](live/README.md#night-bay). The [Owl wallpaper](live/wallpaper-everettian.owl) switches automatically between the Galaxy Z Fold8 cover and unfolded layouts.
+[Set up the video loops or Omalauncher wallpaper](live/README.md#night-bay). The [Owl wallpaper](live/Night-Bay.owl) switches automatically between the Galaxy Z Fold8 cover and unfolded layouts.
 
 ## Seoul
 
@@ -118,11 +118,11 @@ The animation uses [tlubowe’s Night Bay lettering](#night-bay), resized and re
 
 | Collection | Covered works |
 | --- | --- |
-| [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/wallpaper-decloak.owl) |
+| [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/Decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
-| [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/wallpaper-farshore-station.owl) |
-| [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/wallpaper-everettian.owl) and [Near Shore](live/wallpaper-near-shore.owl) Owl wallpapers |
-| [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/wallpaper-seoul.owl) |
+| [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/Farshore-Station.owl) |
+| [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/Night-Bay.owl) and [Near Shore](live/Near-Shore.owl) Owl wallpapers |
+| [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/Seoul.owl) |
 | [Sprawl Rain](#sprawl-rain) | Both PNGs, both MP4 loops, the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
 The license covers each complete Owl wallpaper, including its embedded artwork and animation. You may share and adapt the works, including commercially. Credit tlubowe, link to the source and license, and describe any changes. For example, an unchanged copy of Decloak can use this credit.
