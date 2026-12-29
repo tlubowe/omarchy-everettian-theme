@@ -96,18 +96,22 @@ Seoul adapts [Night Bay’s pixel wordmark](#night-bay) in Everettian blue (`#7c
 
 ## Sprawl Rain
 
-![Rain falling over the blue city in The Sprawl](live/Sprawl-Rain.jpg)
+![Six pedestrians on a rain-slick walkway under the red Everettian wordmark](live/Sprawl-Rain.jpg)
 
-Pedestrians pass through the rain as smoke drifts above the city. The Everettian lettering briefly glitches during each silent 24-second loop.
+Clear umbrellas catch the city lights. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The original Night Bay lettering flashes briefly as the crowd passes.
 
-| Display | Wallpaper | Video |
+| Display | Static | Live |
 | --- | --- | --- |
-| Desktop · 1920×1200 | [PNG](backgrounds/sprawl-rain.png) | [MP4](live/Sprawl-Rain.mp4) |
-| Ultrawide · 3440×1440 | [PNG](backgrounds/sprawl-rain-wide.png) | [MP4](live/Sprawl-Rain-Wide.mp4) |
+| Desktop | [1920×1080 PNG](backgrounds/sprawl-rain.png) | [1920×1080 MP4](live/Sprawl-Rain.mp4) |
+| Ultrawide | [3440×1440 PNG](backgrounds/sprawl-rain-wide.png) | [3440×1440 MP4](live/Sprawl-Rain-Wide.mp4) |
+| Fold8 cover | [1248×1972 PNG](mobile/sprawl-rain/Sprawl-Rain-Cover.png) | [1248×1972 MP4](mobile/sprawl-rain/Sprawl-Rain-Cover.mp4) |
+| Fold8 unfolded · portrait | [1848×2448 PNG](mobile/sprawl-rain/Sprawl-Rain-Unfolded.png) | [1386×1836 MP4](mobile/sprawl-rain/Sprawl-Rain-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [2448×1848 PNG](mobile/sprawl-rain/Sprawl-Rain-Wide.png) | [1836×1386 MP4](mobile/sprawl-rain/Sprawl-Rain-Wide.mp4) |
+| Tall phone | [1080×2340 PNG](mobile/sprawl-rain/Sprawl-Rain-Tall.png) | [1080×2340 MP4](mobile/sprawl-rain/Sprawl-Rain-Tall.mp4) |
 
-[Download the loops and set up playback](live/README.md#sprawl-rain).
+[Set up the loops or the fold-aware Omalauncher wallpaper](live/README.md#sprawl-rain). The desktop loops last 24 seconds and the phone loops last 14 seconds, all at 40 fps.
 
-The animation uses [tlubowe’s Night Bay lettering](#night-bay), resized and recolored under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Sprawl Rain adapts [Night Bay’s pixel wordmark](#night-bay) in red with small edge corrections on the R and N. [tlubowe](https://github.com/tlubowe) licenses the collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 <a id="dusk-license"></a>
 <a id="night-bay-license"></a>
@@ -123,7 +127,7 @@ The animation uses [tlubowe’s Night Bay lettering](#night-bay), resized and re
 | [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/Farshore-Station.owl) |
 | [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/Night-Bay.owl) and [Near Shore](live/Near-Shore.owl) Owl wallpapers |
 | [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/Seoul.owl) |
-| [Sprawl Rain](#sprawl-rain) | Both PNGs, both MP4 loops, the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
+| [Sprawl Rain](#sprawl-rain) | All six PNGs, six MP4 loops, the [Omalauncher wallpaper](live/Sprawl-Rain.owl), the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
 The license covers each complete Owl wallpaper, including its embedded artwork and animation. You may share and adapt the works, including commercially. Credit tlubowe, link to the source and license, and describe any changes. For example, an unchanged copy of Decloak can use this credit.
 

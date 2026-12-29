@@ -77,9 +77,20 @@ bash play.sh Seoul-Ultrawide DP-1
 
 ## Sprawl Rain
 
-Download the [desktop MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.mp4) or [ultrawide MP4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain-Wide.mp4). Both loop for 24 seconds at 20 fps. The ultrawide version crops and scales the desktop scene. [Preview and matching stills](../README.md#sprawl-rain).
+[Preview the scene and download all six sizes](../README.md#sprawl-rain). The silent H.264 loops run at 40 fps. The [desktop](Sprawl-Rain.mp4) and [ultrawide](Sprawl-Rain-Wide.mp4) videos last 24 seconds. Each [phone video](../mobile/sprawl-rain/) lasts 14 seconds.
 
-With [mpvpaper](#desktop) installed, run `bash play.sh Sprawl-Rain` from this folder or `bash play.sh Sprawl-Rain-Wide DP-1` for a specific monitor.
+**Wayland** — With [mpvpaper](#desktop) installed, run one command from this folder. Replace `DP-1` with your monitor name.
+
+```sh
+bash play.sh Sprawl-Rain-Desktop
+bash play.sh Sprawl-Rain-Ultrawide DP-1
+```
+
+The original names `Sprawl-Rain` and `Sprawl-Rain-Wide` still work.
+
+**Omalauncher** — On Android 13 or later with Owl 32, save [Sprawl-Rain.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.owl) in `~/.config/omalauncher/widgets/`. Choose **Everettian • Sprawl Rain** under **Settings → Style → Wallpaper** for Home or Lock screen and confirm in Android if prompted. The wallpaper adapts to folding and rotation. Battery saver pauses the scene with the lettering visible.
+
+**Gallery** — Choose a cover, portrait, landscape or tall [phone clip](../mobile/sprawl-rain/) and use **Set as wallpaper** where supported.
 
 ## Desktop
 
@@ -95,7 +106,7 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 22 MP4 loops, the [Farshore Station](Farshore-Station.jpg), [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Seoul](Seoul.owl), [Farshore Station](Farshore-Station.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 26 MP4 loops, the [Farshore Station](Farshore-Station.jpg), [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Farshore Station](Farshore-Station.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
 

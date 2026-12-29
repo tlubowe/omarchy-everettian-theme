@@ -5,6 +5,8 @@ cd -- "$(dirname -- "$0")"
 name="${1:-Night-Bay-Desktop}"
 # Keep existing commands working after grouping videos by collection.
 case "$name" in
+  Sprawl-Rain-Desktop) name=Sprawl-Rain ;;
+  Sprawl-Rain-Ultrawide) name=Sprawl-Rain-Wide ;;
   Desktop|Ultrawide|Cover|Cover-14s|Unfolded|Unfolded-14s) name="Night-Bay-$name" ;;
   Chongqing|Chongqing-Wide|Medellin|Medellin-Wide) name="Dusk-$name" ;;
 esac
