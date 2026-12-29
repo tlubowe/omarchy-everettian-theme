@@ -1,5 +1,20 @@
 # Everettian · Live wallpapers
 
+## Seoul
+
+[Preview Seoul and download all six stills and videos](../README.md#seoul). The silent H.264 loops run for 14 seconds at 20 fps.
+
+**Wayland** — With [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run one command from this folder. The first uses all outputs. For ultrawide, replace `DP-1` with your monitor name.
+
+```sh
+bash play.sh Seoul-Desktop
+bash play.sh Seoul-Ultrawide DP-1
+```
+
+**Omalauncher** — On Android 13 or later with Owl 32, save [wallpaper-seoul.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/wallpaper-seoul.owl) in `~/.config/omalauncher/widgets/`. Under **Settings → Style → Wallpaper**, select **Everettian • Seoul** for Home or Lock screen. Confirm in Android if prompted. The scene reframes as you fold or rotate the phone. Battery saver pauses the animation with the wordmark visible.
+
+**Gallery** — For a fixed layout, open the [phone video](../mobile/seoul/) matching your display and choose **Set as wallpaper** if available.
+
 ## Farshore Station
 
 [Desktop · 1920×1200](Farshore-Station.mp4) · [Ultrawide · 3440×1440](Farshore-Station-Wide.mp4) · [Preview and matching stills](../README.md#farshore-station)
@@ -80,7 +95,7 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 16 MP4 loops, the [Farshore Station](Farshore-Station.jpg), [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Farshore Station](wallpaper-farshore-station.owl), [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 22 MP4 loops, the [Farshore Station](Farshore-Station.jpg), [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Seoul](wallpaper-seoul.owl), [Farshore Station](wallpaper-farshore-station.owl), [Decloak](wallpaper-decloak.owl), [Night Bay](wallpaper-everettian.owl) and [Near Shore](wallpaper-near-shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
 

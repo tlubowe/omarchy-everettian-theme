@@ -12,9 +12,28 @@ Custom Everettian artwork by [tlubowe](https://github.com/tlubowe) · [CC BY 4.0
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the 17 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the 19 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 If you pinned a wallpaper by filename, drop the leading number and hyphen. For example, `0-night-bay.png` is now [night-bay.png](backgrounds/night-bay.png).
+
+## Seoul
+
+![Blue Everettian lettering above Seoul’s neon skyline and a golden bridge reflected in the Han River](backgrounds/seoul.png)
+
+The sky-blue wordmark breaks into falling pixels, disappears and rebuilds from left to right. Traffic crosses the bridge as gold reflections ripple beneath its piers and mint light stretches across the Han below Lotte World Tower.
+
+| Display | Static | Live |
+| --- | --- | --- |
+| Desktop | [1920×1080 PNG](backgrounds/seoul.png) | [1920×1080 MP4](live/Seoul-Desktop.mp4) |
+| Ultrawide | [3440×1440 PNG](backgrounds/seoul-wide.png) | [3440×1440 MP4](live/Seoul-Ultrawide.mp4) |
+| Fold8 cover | [1248×1972 PNG](mobile/seoul/Seoul-Cover.png) | [1248×1972 MP4](mobile/seoul/Seoul-Cover.mp4) |
+| Fold8 unfolded · portrait | [1848×2448 PNG](mobile/seoul/Seoul-Unfolded.png) | [1386×1836 MP4](mobile/seoul/Seoul-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [2448×1848 PNG](mobile/seoul/Seoul-Wide.png) | [1836×1386 MP4](mobile/seoul/Seoul-Wide.mp4) |
+| Tall phone | [1080×2340 PNG](mobile/seoul/Seoul-Tall.png) | [1080×2340 MP4](mobile/seoul/Seoul-Tall.mp4) |
+
+[Set up the 14-second loops or the fold-aware Omalauncher wallpaper](live/README.md#seoul).
+
+Seoul adapts [Night Bay’s pixel wordmark](#night-bay) in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Farshore Station
 
@@ -94,6 +113,7 @@ The portrait edition keeps the full Everettian wordmark and shoreline in view on
 
 | Collection | Covered works |
 | --- | --- |
+| [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/wallpaper-seoul.owl) |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/wallpaper-decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
 | [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/wallpaper-farshore-station.owl) |
