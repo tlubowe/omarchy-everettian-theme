@@ -24,21 +24,6 @@ The four silent Dusk loops run for 24 seconds at 20 fps. [Preview both cities an
 
 From this folder, use the [desktop helper](#desktop) with the filename without its extension. For example, run `bash play.sh Dusk-Chongqing` or `bash play.sh Dusk-Medellin-Wide DP-1`.
 
-## Farshore Station
-
-[Desktop · 1920×1200](Farshore-Station.mp4) · [Ultrawide · 3440×1440](Farshore-Station-Wide.mp4) · [Preview and matching stills](../README.md#farshore-station)
-
-Both silent H.264 videos loop every 48 seconds at 24 fps. The ultrawide edition keeps the full station ring and the overlook in view.
-
-With [mpvpaper](#desktop) installed, run either command from this folder. Replace `DP-1` with your monitor name or omit it for all outputs.
-
-```sh
-bash play.sh Farshore-Station
-bash play.sh Farshore-Station-Wide DP-1
-```
-
-On Android 13 or later with Owl 32, copy [Farshore-Station.owl](Farshore-Station.owl) to `~/.config/omalauncher/widgets/`. In **Settings → Style → Wallpaper**, choose Home or Lock screen and select **Everettian • Farshore Station**. The wallpaper adapts to cover and unfolded screens, runs at 20 fps and pauses in battery saver mode.
-
 ## Night Bay
 
 Copy [Night-Bay.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay.owl) to `~/.config/omalauncher/widgets/`. Open **Settings → Style → Wallpaper** in Omalauncher, select Home or Lock screen, and choose **Everettian Night Bay**. Use the button below the pictures if Android asks you to enable the launcher wallpaper. The shader requires Owl 32 and Android 13 or later.
@@ -106,7 +91,7 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 26 MP4 loops, the [Farshore Station](Farshore-Station.jpg), [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Farshore Station](Farshore-Station.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
 

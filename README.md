@@ -12,7 +12,7 @@ Custom Everettian artwork by [tlubowe](https://github.com/tlubowe) · [CC BY 4.0
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the 19 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the 17 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 If you pinned a wallpaper by filename, drop the leading number and hyphen. For example, `0-night-bay.png` is now [night-bay.png](backgrounds/night-bay.png).
 
@@ -41,21 +41,6 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 | Medellín | [PNG](backgrounds/dusk-medellin.png) · [MP4](live/Dusk-Medellin.mp4) | [PNG](backgrounds/dusk-medellin-wide.png) · [MP4](live/Dusk-Medellin-Wide.mp4) |
 
 Both [24-second loops](live/README.md#dusk) adapt the [Night Bay](#night-bay) wordmark by tlubowe.
-
-## Farshore Station
-
-![Trains circle the Everettian wordmark above a canal as two people watch from the overlook](live/Farshore-Station.jpg)
-
-Shuttles run along the station wings and pass beneath the main line. Local trains pause where the wings meet the ring, while a smaller loop circles in the distance. Sunlight moves across six skylights as the city turns violet.
-
-| Display | Wallpaper | Video |
-| --- | --- | --- |
-| Desktop · 1920×1200 | [PNG](backgrounds/farshore-station.png) | [MP4](live/Farshore-Station.mp4) |
-| Ultrawide · 3440×1440 | [PNG](backgrounds/farshore-station-wide.png) | [MP4](live/Farshore-Station-Wide.mp4) |
-
-[Set up the 48-second loops or the fold-aware Omalauncher wallpaper](live/README.md#farshore-station).
-
-Farshore Station adapts [tlubowe’s Night Bay lettering](#night-bay), recolored in gold. [tlubowe](https://github.com/tlubowe) licenses the collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Night Bay
 
@@ -124,7 +109,6 @@ Sprawl Rain adapts [Night Bay’s pixel wordmark](#night-bay) in red with small 
 | --- | --- |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/Decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
-| [Farshore Station](#farshore-station) | Both PNGs, both MP4 loops, the [scene preview](live/Farshore-Station.jpg) and the [dynamic Owl wallpaper](live/Farshore-Station.owl) |
 | [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/Night-Bay.owl) and [Near Shore](live/Near-Shore.owl) Owl wallpapers |
 | [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/Seoul.owl) |
 | [Sprawl Rain](#sprawl-rain) | All six PNGs, six MP4 loops, the [Omalauncher wallpaper](live/Sprawl-Rain.owl), the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
