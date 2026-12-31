@@ -109,7 +109,7 @@ Two 5K scenes inspired by Neal Stephenson’s novel *Snow Crash* (1992), painted
 
 ![Six pedestrians on a rain-slick walkway under the red Everettian wordmark](live/Sprawl-Rain.jpg)
 
-Clear umbrellas catch the city lights. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The original Night Bay lettering flashes briefly as the crowd passes.
+Inspired by the rain-drenched megacity of William Gibson’s novel *Neuromancer* (1984), clear umbrellas catch the city lights along an elevated promenade. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The original Night Bay lettering flashes briefly as the crowd passes.
 
 | Display | Static | Live |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Clear umbrellas catch the city lights. Look for the walker in a conical rain hat
 
 [Set up the loops or the fold-aware Omalauncher wallpaper](live/README.md#sprawl-rain). The desktop loops last 24 seconds and the phone loops last 14 seconds, all at 40 fps.
 
-Sprawl Rain adapts [Night Bay’s pixel wordmark](#night-bay) in red with small edge corrections on the R and N. [tlubowe](https://github.com/tlubowe) licenses the collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Sprawl Rain adapts [Night Bay’s pixel wordmark](#night-bay) in red with small edge corrections on the R and N. [tlubowe](https://github.com/tlubowe) licenses the original visual artwork and animation in Sprawl Rain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. *Neuromancer* and its referenced *Sprawl* setting and concepts belong to William Gibson and their respective rightsholders ([see literary inspiration and third-party rights](#literary-inspiration-and-third-party-rights)).
 
 <a id="dusk-license"></a>
 <a id="night-bay-license"></a>
@@ -149,12 +149,13 @@ The [MIT license](LICENSE) covers the palette, documentation and [playback helpe
 
 ### Literary inspiration and third-party rights
 
-The [Carbon](#carbon) and [Snow](#snow) collections are original visual homages created for the Everettian theme and inspired by classic cyberpunk literature:
+The [Carbon](#carbon), [Snow](#snow) and [Sprawl Rain](#sprawl-rain) collections are original visual homages created for the Everettian theme and inspired by classic cyberpunk literature:
 
 - **Carbon** is inspired by *Altered Carbon* (*Victor Gollancz Ltd / Del Rey*, 2002) by **Richard K. Morgan**. Referenced settings, locations and fictional elements—including *Head in the Clouds*, *Suntouch House* and *Bay City*—were created by and remain the intellectual property of Richard K. Morgan and their respective publishing or adaptation rightsholders.
 - **Snow** is inspired by *Snow Crash* (*Bantam Books*, 1992) by **Neal Stephenson**. Referenced characters, locations and fictional elements—including *Hiro Protagonist*, *Y.T.* / *Kouriers*, *The Black Sun* and *Burbclaves* (*Mr. Lee’s Greater Hong Kong*)—were created by and remain the intellectual property of Neal Stephenson and their respective publishing or adaptation rightsholders.
+- **Sprawl Rain** is inspired by *Neuromancer* (*Ace Books*, 1984) and the *Sprawl* trilogy by **William Gibson**. Referenced settings, locations and fictional elements—including *the Sprawl* (*BAMA*, the Boston–Atlanta Metropolitan Axis) and related cyberpunk street and cybernetic motifs—were created by and remain the intellectual property of William Gibson and their respective publishing or adaptation rightsholders.
 
-In accordance with [CC BY 4.0 Sections 2(a)(1) and 2(b)](https://creativecommons.org/licenses/by/4.0/legalcode#s2a1), the Creative Commons license applies solely to [tlubowe](https://github.com/tlubowe)’s original visual compositions and Everettian artistic expression, to the extent of the rights tlubowe holds. It does not grant any copyright, trademark, adaptation, character or publicity rights in the underlying literary works, titles, characters or fictional locations held by third parties. These works are independent, unofficial homages and are not affiliated with, sponsored by or endorsed by Neal Stephenson, Richard K. Morgan, their publishers or any adaptation licensees.
+In accordance with [CC BY 4.0 Sections 2(a)(1) and 2(b)](https://creativecommons.org/licenses/by/4.0/legalcode#s2a1), the Creative Commons license applies solely to [tlubowe](https://github.com/tlubowe)’s original visual compositions, pixel artwork, shaders and Everettian artistic expression, to the extent of the rights tlubowe holds. It does not grant any copyright, trademark, adaptation, character or publicity rights in the underlying literary works, titles, characters or fictional locations held by third parties. These works are independent, unofficial homages and are not affiliated with, sponsored by or endorsed by William Gibson, Richard K. Morgan, Neal Stephenson, their publishers or any adaptation licensees.
 
 ## 5K wallpapers and artist credits
 
