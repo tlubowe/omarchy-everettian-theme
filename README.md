@@ -12,9 +12,22 @@ Custom Everettian artwork by [tlubowe](https://github.com/tlubowe) · [CC BY 4.0
 omarchy theme install https://github.com/tlubowe/omarchy-everettian-theme
 ```
 
-Run `omarchy theme bg next` to cycle through the 17 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
+Run `omarchy theme bg next` to cycle through the 25 static wallpapers. To return to the theme later, run `omarchy theme set everettian`.
 
 If you pinned a wallpaper by filename, drop the leading number and hyphen. For example, `0-night-bay.png` is now [night-bay.png](backgrounds/night-bay.png).
+
+## Carbon
+
+![Head in the Clouds moored above a rain-swept harbor and Suntouch House lit by a sunbeam on coastal cliffs](previews/Carbon.jpg)
+
+Two 5K scenes inspired by Richard K. Morgan’s novel *Altered Carbon* (2002), painted in the Everettian violet and mint palette. In Head in the Clouds, a spinner climbs on twin mint thrusters toward the moored airship above Bay City’s harbor. In Suntouch House, a sunbeam breaks through storm clouds over a cliffside estate and a parked hovercraft above crashing surf. Each ultrawide edition extends the horizon on both sides without cropping the vertical composition.
+
+| Scene | Desktop · 5120×2880 | Ultrawide · 5120×2160 |
+| --- | --- | --- |
+| Head in the Clouds | [JPG](backgrounds/carbon-head-in-the-clouds.jpg) | [JPG](backgrounds/carbon-head-in-the-clouds-wide.jpg) |
+| Suntouch House | [JPG](backgrounds/carbon-suntouch-house.jpg) | [JPG](backgrounds/carbon-suntouch-house-wide.jpg) |
+
+[tlubowe](https://github.com/tlubowe) licenses the original visual artwork in Carbon under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. *Altered Carbon* and its referenced locations and concepts belong to Richard K. Morgan and their respective rightsholders ([see literary inspiration and third-party rights](#literary-inspiration-and-third-party-rights)).
 
 ## Decloak
 
@@ -79,6 +92,19 @@ The sky-blue wordmark breaks into falling pixels, disappears and rebuilds from l
 
 Seoul adapts [Night Bay’s pixel wordmark](#night-bay) in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Snow
+
+![Hiro Protagonist outside the Black Sun pyramid and a Kourier towed on a taut harpoon line toward a fortified pagoda gate](previews/Snow.jpg)
+
+Two 5K scenes inspired by Neal Stephenson’s novel *Snow Crash* (1992), painted in the Everettian violet and mint palette. Outside The Black Sun, Hiro Protagonist stands with twin katanas and his parked motorcycle before the stepped pyramid as a mint monorail passes overhead. In Burbclave Kourier Run, a Kourier on glowing smartwheels leans back against a taut magnetic harpoon line behind a speeding car on a rain-slick overpass toward a fortified pagoda gate. Each ultrawide edition extends the cityscape on both sides without cropping the vertical composition.
+
+| Scene | Desktop · 5120×2880 | Ultrawide · 5120×2160 |
+| --- | --- | --- |
+| The Black Sun | [JPG](backgrounds/snow-black-sun.jpg) | [JPG](backgrounds/snow-black-sun-wide.jpg) |
+| Burbclave Kourier Run | [JPG](backgrounds/snow-burbclave-kourier-run.jpg) | [JPG](backgrounds/snow-burbclave-kourier-run-wide.jpg) |
+
+[tlubowe](https://github.com/tlubowe) licenses the original visual artwork in Snow under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. *Snow Crash* and its referenced characters, locations and concepts belong to Neal Stephenson and their respective rightsholders ([see literary inspiration and third-party rights](#literary-inspiration-and-third-party-rights)).
+
 ## Sprawl Rain
 
 ![Six pedestrians on a rain-slick walkway under the red Everettian wordmark](live/Sprawl-Rain.jpg)
@@ -107,21 +133,32 @@ Sprawl Rain adapts [Night Bay’s pixel wordmark](#night-bay) in red with small 
 
 | Collection | Covered works |
 | --- | --- |
+| [Carbon](#carbon) | Head in the Clouds and Suntouch House in both 5K sizes and the [collection preview](previews/Carbon.jpg) |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/Decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](live/Dusk.jpg) |
 | [Night Bay](#night-bay) | All three PNGs, six MP4 loops and the [Night Bay](live/Night-Bay.owl) and [Near Shore](live/Near-Shore.owl) Owl wallpapers |
 | [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/Seoul.owl) |
+| [Snow](#snow) | The Black Sun and Burbclave Kourier Run in both 5K sizes and the [collection preview](previews/Snow.jpg) |
 | [Sprawl Rain](#sprawl-rain) | All six PNGs, six MP4 loops, the [Omalauncher wallpaper](live/Sprawl-Rain.owl), the [scene preview](live/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
 The license covers each complete Owl wallpaper, including its embedded artwork and animation. You may share and adapt the works, including commercially. Credit tlubowe, link to the source and license, and describe any changes. For example, an unchanged copy of Decloak can use this credit.
 
 > [Everettian Decloak](https://github.com/tlubowe/omarchy-everettian-theme#decloak) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The [MIT license](LICENSE) covers the palette, documentation and [playback helper](live/play.sh). Neither project license covers the [two 5K wallpapers](#5k-wallpapers-and-artist-credits) or the [NASA photographs](#credits-and-reuse).
+The [MIT license](LICENSE) covers the palette, documentation and [playback helper](live/play.sh). Neither project license covers the [two third-party 5K wallpapers](#5k-wallpapers-and-artist-credits) or the [NASA photographs](#credits-and-reuse).
+
+### Literary inspiration and third-party rights
+
+The [Carbon](#carbon) and [Snow](#snow) collections are original visual homages created for the Everettian theme and inspired by classic cyberpunk literature:
+
+- **Carbon** is inspired by *Altered Carbon* (*Victor Gollancz Ltd / Del Rey*, 2002) by **Richard K. Morgan**. Referenced settings, locations and fictional elements—including *Head in the Clouds*, *Suntouch House* and *Bay City*—were created by and remain the intellectual property of Richard K. Morgan and their respective publishing or adaptation rightsholders.
+- **Snow** is inspired by *Snow Crash* (*Bantam Books*, 1992) by **Neal Stephenson**. Referenced characters, locations and fictional elements—including *Hiro Protagonist*, *Y.T.* / *Kouriers*, *The Black Sun* and *Burbclaves* (*Mr. Lee’s Greater Hong Kong*)—were created by and remain the intellectual property of Neal Stephenson and their respective publishing or adaptation rightsholders.
+
+In accordance with [CC BY 4.0 Sections 2(a)(1) and 2(b)](https://creativecommons.org/licenses/by/4.0/legalcode#s2a1), the Creative Commons license applies solely to [tlubowe](https://github.com/tlubowe)’s original visual compositions and Everettian artistic expression, to the extent of the rights tlubowe holds. It does not grant any copyright, trademark, adaptation, character or publicity rights in the underlying literary works, titles, characters or fictional locations held by third parties. These works are independent, unofficial homages and are not affiliated with, sponsored by or endorsed by Neal Stephenson, Richard K. Morgan, their publishers or any adaptation licensees.
 
 ## 5K wallpapers and artist credits
 
-Both 5120×2880 wallpapers are credited below. Rights remain with the respective creators. The theme’s MIT license excludes these works. No separate redistribution license has been verified.
+Both third-party 5120×2880 wallpapers below are credited to their respective creators. Rights remain with those creators. The theme’s MIT and CC BY 4.0 licenses exclude these two works, and no separate redistribution license has been verified.
 
 | Artwork | Artist | Source |
 | --- | --- | --- |
