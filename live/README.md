@@ -93,6 +93,6 @@ Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings 
 
 [tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
-When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews.
+When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews, and [literary inspiration and third-party rights](../README.md#literary-inspiration-and-third-party-rights) for attribution covering Sprawl Rain’s inspiration from William Gibson’s *Neuromancer* (1984).
 
 The [playback helper](play.sh) and documentation use the [MIT license](../LICENSE).
