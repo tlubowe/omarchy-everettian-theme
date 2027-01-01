@@ -86,10 +86,9 @@ case "$PROFILE:$MODE" in
       "$ROOT/live"/*-Desktop.mp4 \
       "$CACHE_DIR"/carbon-*.jpg \
       "$CACHE_DIR"/snow-*.jpg \
+      "$CACHE_DIR"/space-*.jpg \
       "$CACHE_DIR"/lucy-edgerunners.jpg \
-      "$CACHE_DIR"/nightfall-porsche.jpg \
-      "$CACHE_DIR"/tokyo-bay.jpg \
-      "$CACHE_DIR"/japan-at-night.jpg
+      "$CACHE_DIR"/nightfall-porsche.jpg
     ;;
   ultrawide:stills)
     stage_files "$ROOT/ultrawide"/*
@@ -108,8 +107,8 @@ case "$PROFILE:$MODE" in
     ;;
   mobile:live)
     stage_files \
-      "$ROOT/mobile/night-bay"/*-14s.mp4 \
-      "$ROOT/mobile/seoul"/*.mp4 \
+      "$ROOT/mobile/night-tokyo"/*-14s.mp4 \
+      "$ROOT/mobile/night-seoul"/*.mp4 \
       "$ROOT/mobile/sprawl-rain"/*.mp4
     ;;
 esac

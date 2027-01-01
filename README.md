@@ -65,42 +65,41 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 
 Both [24-second loops](live/README.md#dusk) adapt the Everettian wordmark by tlubowe.
 
-## Night Bay
+<a id="night-bay"></a>
+<a id="near-shore"></a>
 
-![Everettian Night Bay with a pixel skyline reflected in the water](ultrawide/night-bay-ultrawide.png)
+## Night
 
-Shooting stars cross the skyline as city lights and hilltop Tokyo Tower ripple across the bay in 2D planar reflections. The Everettian lettering briefly glitches once per loop. The ultrawide edition extends the shoreline on both sides, while the Fold8 editions frame the full wordmark and shoreline for cover and unfolded displays.
+![Tokyo’s bayfront skyline with Tokyo Tower and Seoul’s golden bridge over the Han River at night](previews/Night.jpg)
+
+Two nocturnal waterfront skylines rendered with the `137×19` Everettian pixel wordmark and 2D planar water reflections. In **Tokyo**, shooting stars cross the twilight sky as harbor lights and hilltop Tokyo Tower ripple across Tokyo Bay, with a brief wordmark sync slip once per loop. In **Seoul**, the sky-blue wordmark (`#7cc4fa`) dissolves into falling pixels and rebuilds from left to right as traffic crosses the golden bridge and mint light shimmers across the Han River below Lotte World Tower.
+
+### Tokyo
 
 | Display | Static | Live · 36 s | Live · 14 s |
 | --- | --- | --- | --- |
-| Desktop | [1920×1200 PNG](backgrounds/night-bay.png) | [1920×1200 MP4](live/Night-Bay-Desktop.mp4) | — |
-| Ultrawide | [3440×1440 PNG](ultrawide/night-bay-ultrawide.png) | [3440×1440 MP4](live/Night-Bay-Ultrawide.mp4) | — |
-| Fold8 cover | [997×1577 PNG](mobile/night-bay/Night-Bay-Cover.png) | [996×1576 MP4](mobile/night-bay/Night-Bay-Cover-36s.mp4) | [996×1576 MP4](mobile/night-bay/Night-Bay-Cover-14s.mp4) |
-| Fold8 unfolded · portrait | [1448×1918 PNG](mobile/night-bay/Night-Bay-Unfolded.png) | — | [1448×1918 MP4](mobile/night-bay/Night-Bay-Unfolded-14s.mp4) |
-| Fold8 unfolded · landscape | [1448×1086 PNG](mobile/night-bay/Night-Bay-Unfolded-Landscape.png) | [1448×1086 MP4](mobile/night-bay/Night-Bay-Unfolded-Landscape-36s.mp4) | — |
+| Desktop | [1920×1200 PNG](backgrounds/night-tokyo.png) | [1920×1200 MP4](live/Night-Tokyo-Desktop.mp4) | — |
+| Ultrawide | [3440×1440 PNG](ultrawide/night-tokyo-ultrawide.png) | [3440×1440 MP4](live/Night-Tokyo-Ultrawide.mp4) | — |
+| Fold8 cover | [997×1577 PNG](mobile/night-tokyo/Night-Tokyo-Cover.png) | [996×1576 MP4](mobile/night-tokyo/Night-Tokyo-Cover-36s.mp4) | [996×1576 MP4](mobile/night-tokyo/Night-Tokyo-Cover-14s.mp4) |
+| Fold8 unfolded · portrait | [1448×1918 PNG](mobile/night-tokyo/Night-Tokyo-Unfolded.png) | — | [1448×1918 MP4](mobile/night-tokyo/Night-Tokyo-Unfolded-14s.mp4) |
+| Fold8 unfolded · landscape | [1448×1086 PNG](mobile/night-tokyo/Night-Tokyo-Unfolded-Landscape.png) | [1448×1086 MP4](mobile/night-tokyo/Night-Tokyo-Unfolded-Landscape-36s.mp4) | — |
 
 <a id="live-wallpapers"></a>
 
-[Set up the video loops or fold-aware Omalauncher wallpaper](live/README.md#night-bay) ([Near-Shore.owl](live/Near-Shore.owl)). The Owl wallpaper uses a raised shoreline with rotation-aware framing across the Galaxy Z Fold8 cover and unfolded layouts.
+[Set up the Tokyo loops or fold-aware Omalauncher wallpaper](live/README.md#night) ([Night-Tokyo.owl](live/Night-Tokyo.owl)). The fold-aware Owl wallpaper uses a raised shoreline with rotation-aware framing and switches automatically between the Galaxy Z Fold8 cover and unfolded layouts.
 
-## Seoul
-
-![Blue Everettian lettering above Seoul’s neon skyline and a golden bridge reflected in the Han River](backgrounds/seoul.png)
-
-The sky-blue wordmark breaks into falling pixels, disappears and rebuilds from left to right. Traffic crosses the bridge as gold reflections ripple beneath its piers and mint light stretches across the Han below Lotte World Tower.
+### Seoul
 
 | Display | Static | Live |
 | --- | --- | --- |
-| Desktop | [1920×1080 PNG](backgrounds/seoul.png) | [1920×1080 MP4](live/Seoul-Desktop.mp4) |
-| Ultrawide | [3440×1440 PNG](ultrawide/seoul-ultrawide.png) | [3440×1440 MP4](live/Seoul-Ultrawide.mp4) |
-| Fold8 cover | [1248×1972 PNG](mobile/seoul/Seoul-Cover.png) | [1248×1972 MP4](mobile/seoul/Seoul-Cover.mp4) |
-| Fold8 unfolded · portrait | [1848×2448 PNG](mobile/seoul/Seoul-Unfolded.png) | [1386×1836 MP4](mobile/seoul/Seoul-Unfolded.mp4) |
-| Fold8 unfolded · landscape | [2448×1848 PNG](mobile/seoul/Seoul-Unfolded-Landscape.png) | [1836×1386 MP4](mobile/seoul/Seoul-Unfolded-Landscape.mp4) |
-| Tall phone | [1080×2340 PNG](mobile/seoul/Seoul-Tall.png) | [1080×2340 MP4](mobile/seoul/Seoul-Tall.mp4) |
+| Desktop | [1920×1080 PNG](backgrounds/night-seoul.png) | [1920×1080 MP4](live/Night-Seoul-Desktop.mp4) |
+| Ultrawide | [3440×1440 PNG](ultrawide/night-seoul-ultrawide.png) | [3440×1440 MP4](live/Night-Seoul-Ultrawide.mp4) |
+| Fold8 cover | [1248×1972 PNG](mobile/night-seoul/Night-Seoul-Cover.png) | [1248×1972 MP4](mobile/night-seoul/Night-Seoul-Cover.mp4) |
+| Fold8 unfolded · portrait | [1848×2448 PNG](mobile/night-seoul/Night-Seoul-Unfolded.png) | [1386×1836 MP4](mobile/night-seoul/Night-Seoul-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [2448×1848 PNG](mobile/night-seoul/Night-Seoul-Unfolded-Landscape.png) | [1836×1386 MP4](mobile/night-seoul/Night-Seoul-Unfolded-Landscape.mp4) |
+| Tall phone | [1080×2340 PNG](mobile/night-seoul/Night-Seoul-Tall.png) | [1080×2340 MP4](mobile/night-seoul/Night-Seoul-Tall.mp4) |
 
-[Set up the 14-second loops or the fold-aware Omalauncher wallpaper](live/README.md#seoul) ([Seoul.owl](live/Seoul.owl)).
-
-Seoul adapts the Everettian wordmark in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[Set up the 14-second Seoul loops or fold-aware Omalauncher wallpaper](live/README.md#seoul) ([Night-Seoul.owl](live/Night-Seoul.owl)). Seoul adapts the Everettian wordmark in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the complete Night collection (Tokyo and Seoul) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Snow
 
@@ -114,6 +113,19 @@ Two 5K scenes inspired by Neal Stephenson’s novel *Snow Crash* (1992), painted
 | Burbclave Kourier Run | [5120×2880 JPG](backgrounds/snow-burbclave-kourier-run.jpg) | [5120×2160 JPG](ultrawide/snow-burbclave-kourier-run-ultrawide.jpg) |
 
 [tlubowe](https://github.com/tlubowe) licenses the original visual artwork in Snow under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. *Snow Crash* and its referenced characters, locations and concepts belong to Neal Stephenson and their respective rightsholders ([see literary inspiration and third-party rights](#literary-inspiration-and-third-party-rights)).
+
+## Space
+
+![Orbital nighttime photographs of Tokyo Bay and the Tokyo–Nagoya–Osaka corridor from the International Space Station](previews/Space.jpg)
+
+Two orbital nighttime photographs of Japan captured from the International Space Station, following the city lights from Tokyo Bay across Nagoya and Osaka.
+
+| Scene | Desktop | Source |
+| --- | --- | --- |
+| Tokyo Bay | [1920×1280 JPG](backgrounds/space-tokyo-bay.jpg) | [NASA · ISS Expedition 62 (`iss062e096115`)](https://images.nasa.gov/details/iss062e096115) |
+| Japan at Night | [1920×1280 JPG](backgrounds/space-japan-at-night.jpg) | [NASA · ISS Expedition 68 (`iss068e021122`)](https://images.nasa.gov/details/iss068e021122) |
+
+Courtesy of NASA (U.S. public domain; [see third-party credits and reuse](#third-party-credits-and-reuse)).
 
 ## Sprawl Rain
 
@@ -136,6 +148,7 @@ Sprawl Rain adapts the Everettian wordmark in red with small edge corrections on
 
 <a id="dusk-license"></a>
 <a id="night-bay-license"></a>
+<a id="night-license"></a>
 
 ## Artwork license
 
@@ -146,8 +159,7 @@ Sprawl Rain adapts the Everettian wordmark in red with small edge corrections on
 | [Carbon](#carbon) | Head in the Clouds and Suntouch House in both 5K sizes and the [collection preview](previews/Carbon.jpg) |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/Decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](previews/Dusk.jpg) |
-| [Night Bay](#night-bay) | All five PNGs, six MP4 loops and the [Near Shore](live/Near-Shore.owl) Owl wallpaper |
-| [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/Seoul.owl) |
+| [Night](#night) | Tokyo (five PNGs, six MP4 loops and [Night-Tokyo.owl](live/Night-Tokyo.owl)), Seoul (six PNGs, six MP4 loops and [Night-Seoul.owl](live/Night-Seoul.owl)), and the [collection preview](previews/Night.jpg) |
 | [Snow](#snow) | The Black Sun and Burbclave Kourier Run in both 5K sizes and the [collection preview](previews/Snow.jpg) |
 | [Sprawl Rain](#sprawl-rain) | All six PNGs, six MP4 loops, the [Omalauncher wallpaper](live/Sprawl-Rain.owl), the [scene preview](previews/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
 
@@ -155,7 +167,7 @@ The license covers each complete Owl wallpaper, including its embedded artwork a
 
 > [Everettian Decloak](https://github.com/tlubowe/omarchy-everettian-theme#decloak) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The [MIT license](LICENSE) covers the palette, documentation and [profile](use.sh) and [playback](live/play.sh) helpers. Neither project license covers the [third-party 5K wallpapers or NASA photographs](#third-party-credits-and-reuse).
+The [MIT license](LICENSE) covers the palette, documentation and [profile](use.sh) and [playback](live/play.sh) helpers. Neither project license covers the [third-party 5K wallpapers or Space NASA photographs](#third-party-credits-and-reuse).
 
 ### Literary inspiration and third-party rights
 
@@ -178,10 +190,10 @@ The four third-party backgrounds below are excluded from the repository’s [MIT
 | --- | --- | --- | --- |
 | [5120×2880 JPG](backgrounds/lucy-edgerunners.jpg) · Lucy Cyberpunk Edgerunners White and Dangerous | [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/) | [HDQwalls · Lucy](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) | Rights remain with creator; no separate redistribution license verified |
 | [5120×2880 JPG](backgrounds/nightfall-porsche.jpg) · Nightfall Drive Cyberpunk Porsche | [James Qiu](https://www.behance.net/93956765293d4) | [HDQwalls · Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) | 16:9 version of James Qiu’s artwork; rights remain with creator; no separate redistribution license verified |
-| [1920×1280 JPG](backgrounds/tokyo-bay.jpg) · Tokyo Bay (March 15, 2020) | NASA / ISS Expedition 62 | [NASA · iss062e096115](https://images.nasa.gov/details/iss062e096115) | U.S. public domain; see [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
-| [1920×1280 JPG](backgrounds/japan-at-night.jpg) · Japan at Night (Tokyo, Nagoya and Osaka, Nov 8, 2022) | NASA / ISS Expedition 68 | [NASA · iss068e021122](https://images.nasa.gov/details/iss068e021122) | U.S. public domain; see [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
+| [1920×1280 JPG](backgrounds/space-tokyo-bay.jpg) · Space · Tokyo Bay (March 15, 2020) | NASA / ISS Expedition 62 | [NASA · iss062e096115](https://images.nasa.gov/details/iss062e096115) | U.S. public domain; see [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
+| [1920×1280 JPG](backgrounds/space-japan-at-night.jpg) · Space · Japan at Night (Tokyo, Nagoya and Osaka, Nov 8, 2022) | NASA / ISS Expedition 68 | [NASA · iss068e021122](https://images.nasa.gov/details/iss068e021122) | U.S. public domain; see [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
 
-NASA imagery is generally in the public domain in the United States; NASA does not endorse this project.
+NASA imagery (including the [Space preview](previews/Space.jpg)) is generally in the public domain in the United States; NASA does not endorse this project.
 
 ## Palette
 

@@ -19,10 +19,10 @@ This folder holds the **12 Desktop and Ultrawide H.264 `.mp4` loops**, the **4 f
   bash ~/.config/omarchy/themes/everettian/use.sh mobile
   ```
   Then open **Settings → Style → Wallpaper** and pick any **Everettian** live wallpaper for Home or Lock screen.
-- **Other Wayland desktops (`mpvpaper`)** — Run [`play.sh`](play.sh) from this folder (pass a monitor name like `DP-1` or omit it for all outputs; legacy short names continue to work):
+- **Other Wayland desktops (`mpvpaper`)** — Run [`play.sh`](play.sh) from this folder (pass a monitor name like `DP-1` or omit it for all outputs; legacy `Night-Bay*`, `Seoul*`, and short names continue to work):
   ```sh
-  bash play.sh Night-Bay-Desktop
-  bash play.sh Night-Bay-Ultrawide DP-1
+  bash play.sh Night-Tokyo-Desktop
+  bash play.sh Night-Seoul-Ultrawide DP-1
   ```
 
 ---
@@ -50,37 +50,45 @@ Silent 24-second H.264 loops at 20 fps. [Preview both cities and download the st
 
 - **Wayland (`mpvpaper`)**: `bash play.sh Dusk-Chongqing-Desktop` or `bash play.sh Dusk-Medellin-Ultrawide DP-1` (legacy `Dusk-Chongqing`, `Dusk-Chongqing-Wide`, `Dusk-Medellin`, and `Dusk-Medellin-Wide` also work).
 
-## Night Bay
+<a id="night-bay"></a>
+<a id="near-shore"></a>
 
-Silent H.264 loops at 20 fps with 2D planar bay reflections. The 36-second versions have three meteor passes and one split-second wordmark glitch near 21 seconds; the 14-second phone clips have two meteor passes and one glitch near 7 seconds. [Preview Night Bay and download the stills](../README.md#night-bay).
+## Night
+
+Silent 20 fps H.264 loops with 2D planar water reflections for **Tokyo** and **Seoul**. [Preview both cities and download the stills](../README.md#night).
+
+### Tokyo
+
+The 36-second Tokyo editions have three meteor passes and one split-second wordmark glitch near 21 seconds; the 14-second phone clips have two meteor passes and one glitch near 7 seconds.
 
 | Display | Live · 36 s | Live · 14 s |
 | --- | --- | --- |
-| Desktop | [1920×1200 MP4](Night-Bay-Desktop.mp4) | — |
-| Ultrawide | [3440×1440 MP4](Night-Bay-Ultrawide.mp4) | — |
-| Fold8 cover | [996×1576 MP4](../mobile/night-bay/Night-Bay-Cover-36s.mp4) | [996×1576 MP4](../mobile/night-bay/Night-Bay-Cover-14s.mp4) |
-| Fold8 unfolded · portrait | — | [1448×1918 MP4](../mobile/night-bay/Night-Bay-Unfolded-14s.mp4) |
-| Fold8 unfolded · landscape | [1448×1086 MP4](../mobile/night-bay/Night-Bay-Unfolded-Landscape-36s.mp4) | — |
+| Desktop | [1920×1200 MP4](Night-Tokyo-Desktop.mp4) | — |
+| Ultrawide | [3440×1440 MP4](Night-Tokyo-Ultrawide.mp4) | — |
+| Fold8 cover | [996×1576 MP4](../mobile/night-tokyo/Night-Tokyo-Cover-36s.mp4) | [996×1576 MP4](../mobile/night-tokyo/Night-Tokyo-Cover-14s.mp4) |
+| Fold8 unfolded · portrait | — | [1448×1918 MP4](../mobile/night-tokyo/Night-Tokyo-Unfolded-14s.mp4) |
+| Fold8 unfolded · landscape | [1448×1086 MP4](../mobile/night-tokyo/Night-Tokyo-Unfolded-Landscape-36s.mp4) | — |
 
-- **Omalauncher**: Save [Near-Shore.owl](Near-Shore.owl) in `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`) and choose **Everettian • Near Shore** in **Settings → Style → Wallpaper**. Uses a raised shoreline with rotation-aware framing across narrow cover and wider unfolded screens and pauses in battery saver mode.
-- **Phone Gallery**: Open the matching 14-second clip in [`../mobile/night-bay/`](../mobile/night-bay/) and choose **Set as wallpaper** where supported.
+- **Wayland (`mpvpaper`)**: `bash play.sh Night-Tokyo-Desktop` or `bash play.sh Night-Tokyo-Ultrawide DP-1` (legacy `Night-Bay-Desktop` and `Night-Bay-Ultrawide` also work).
+- **Omalauncher**: Save [Night-Tokyo.owl](Night-Tokyo.owl) in `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`) and select **Everettian • Night Tokyo** in **Settings → Style → Wallpaper**. Uses a raised shoreline with rotation-aware framing across narrow cover and wider unfolded screens and pauses in battery saver mode.
+- **Phone Gallery**: Open the matching 14-second clip in [`../mobile/night-tokyo/`](../mobile/night-tokyo/) and choose **Set as wallpaper** where supported.
 
-## Seoul
+### Seoul
 
-Silent 14-second H.264 loops at 20 fps. [Preview Seoul and download all six stills](../README.md#seoul).
+Silent 14-second H.264 loops at 20 fps.
 
 | Display | Live |
 | --- | --- |
-| Desktop | [1920×1080 MP4](Seoul-Desktop.mp4) |
-| Ultrawide | [3440×1440 MP4](Seoul-Ultrawide.mp4) |
-| Fold8 cover | [1248×1972 MP4](../mobile/seoul/Seoul-Cover.mp4) |
-| Fold8 unfolded · portrait | [1386×1836 MP4](../mobile/seoul/Seoul-Unfolded.mp4) |
-| Fold8 unfolded · landscape | [1836×1386 MP4](../mobile/seoul/Seoul-Unfolded-Landscape.mp4) |
-| Tall phone | [1080×2340 MP4](../mobile/seoul/Seoul-Tall.mp4) |
+| Desktop | [1920×1080 MP4](Night-Seoul-Desktop.mp4) |
+| Ultrawide | [3440×1440 MP4](Night-Seoul-Ultrawide.mp4) |
+| Fold8 cover | [1248×1972 MP4](../mobile/night-seoul/Night-Seoul-Cover.mp4) |
+| Fold8 unfolded · portrait | [1386×1836 MP4](../mobile/night-seoul/Night-Seoul-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [1836×1386 MP4](../mobile/night-seoul/Night-Seoul-Unfolded-Landscape.mp4) |
+| Tall phone | [1080×2340 MP4](../mobile/night-seoul/Night-Seoul-Tall.mp4) |
 
-- **Wayland (`mpvpaper`)**: `bash play.sh Seoul-Desktop` or `bash play.sh Seoul-Ultrawide DP-1`.
-- **Omalauncher**: Save [Seoul.owl](Seoul.owl) in `~/.config/omalauncher/widgets/` and select **Everettian • Seoul** in **Settings → Style → Wallpaper**. Reframes automatically on fold or rotation and pauses with the wordmark visible in battery saver mode.
-- **Phone Gallery**: Open the matching clip in [`../mobile/seoul/`](../mobile/seoul/) and choose **Set as wallpaper**.
+- **Wayland (`mpvpaper`)**: `bash play.sh Night-Seoul-Desktop` or `bash play.sh Night-Seoul-Ultrawide DP-1` (legacy `Seoul-Desktop` and `Seoul-Ultrawide` also work).
+- **Omalauncher**: Save [Night-Seoul.owl](Night-Seoul.owl) in `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`) and select **Everettian • Night Seoul** in **Settings → Style → Wallpaper**. Reframes automatically on fold or rotation and pauses with the wordmark visible in battery saver mode.
+- **Phone Gallery**: Open the matching clip in [`../mobile/night-seoul/`](../mobile/night-seoul/) and choose **Set as wallpaper**.
 
 ## Sprawl Rain
 
@@ -104,15 +112,15 @@ Silent H.264 loops at 40 fps (24 seconds on Desktop and Ultrawide; 14 seconds on
 In any standalone video wallpaper player, import the matching `.mp4` from `live/`, enable loop, and use fit to preserve the whole artwork. On a Wayland desktop with [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run from `live/`:
 
 ```sh
-bash play.sh Night-Bay-Desktop
-bash play.sh Night-Bay-Ultrawide DP-1
+bash play.sh Night-Tokyo-Desktop
+bash play.sh Night-Seoul-Ultrawide DP-1
 ```
 
 Stop with `Ctrl+C`. [`play.sh`](play.sh) runs in the foreground and leaves startup settings untouched.
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Carbon](../previews/Carbon.jpg), [Dusk](../previews/Dusk.jpg), [Snow](../previews/Snow.jpg) and [Sprawl Rain](../previews/Sprawl-Rain.jpg) previews, and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Carbon](../previews/Carbon.jpg), [Dusk](../previews/Dusk.jpg), [Night](../previews/Night.jpg), [Snow](../previews/Snow.jpg) and [Sprawl Rain](../previews/Sprawl-Rain.jpg) previews, and the complete [Sprawl Rain](Sprawl-Rain.owl), [Night Seoul](Night-Seoul.owl), [Decloak](Decloak.owl) and [Night Tokyo](Night-Tokyo.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews, and [literary inspiration and third-party rights](../README.md#literary-inspiration-and-third-party-rights) for attribution covering literary inspirations (*Altered Carbon*, *Snow Crash*, and *Neuromancer*).
 
