@@ -22,7 +22,7 @@ Wallpapers are organized by form factor ([`backgrounds/`](backgrounds/) for 16:9
 | --- | --- | --- | --- |
 | **4K / 5K Desktop** (`16:9` · `16:10`) | Default (`14` scenes), or `bash ~/.config/omarchy/themes/everettian/use.sh desktop` | `bash ~/.config/omarchy/themes/everettian/use.sh desktop --live` (`6` loops) | `bash ~/.config/omarchy/themes/everettian/use.sh desktop --all` (`14` scenes) |
 | **Ultrawide** (`21:9` · `3440×1440` & `5120×2160`) | `bash ~/.config/omarchy/themes/everettian/use.sh ultrawide` (`10` scenes) | `bash ~/.config/omarchy/themes/everettian/use.sh ultrawide --live` (`6` loops) | `bash ~/.config/omarchy/themes/everettian/use.sh ultrawide --all` (`10` scenes) |
-| **Mobile & Foldable** (Omalauncher / Fold8 / Tall) | `bash ~/.config/omarchy/themes/everettian/use.sh mobile` (`11` stills + `5` `.owl` shaders) | `bash ~/.config/omarchy/themes/everettian/use.sh mobile --live` (`11` loops + `5` `.owl` shaders) | Pick an `.owl` live shader in **Settings → Style → Wallpaper**, or download a phone file below |
+| **Mobile & Foldable** (Omalauncher / Fold8 / Tall) | `bash ~/.config/omarchy/themes/everettian/use.sh mobile` (`11` stills + `4` `.owl` shaders) | `bash ~/.config/omarchy/themes/everettian/use.sh mobile --live` (`10` loops + `4` `.owl` shaders) | Pick an `.owl` live shader in **Settings → Style → Wallpaper**, or download a phone file below |
 
 Pass `--no-picker` to apply a random wallpaper silently without opening `omarchy background`. On non-Omarchy Wayland desktops, see [live/README.md](live/README.md) for `mpvpaper` playback.
 
@@ -81,7 +81,7 @@ Shooting stars cross the skyline as city lights and hilltop Tokyo Tower ripple a
 
 <a id="live-wallpapers"></a>
 
-[Set up the video loops or Omalauncher wallpapers](live/README.md#night-bay). Both fold-aware Owl wallpapers—[Night-Bay.owl](live/Night-Bay.owl) and [Near-Shore.owl](live/Near-Shore.owl) (raised shoreline)—switch automatically between the Galaxy Z Fold8 cover and unfolded layouts.
+[Set up the video loops or fold-aware Omalauncher wallpaper](live/README.md#night-bay) ([Near-Shore.owl](live/Near-Shore.owl)). The Owl wallpaper uses a raised shoreline with rotation-aware framing across the Galaxy Z Fold8 cover and unfolded layouts.
 
 ## Seoul
 
@@ -146,7 +146,7 @@ Sprawl Rain adapts the Everettian wordmark in red with small edge corrections on
 | [Carbon](#carbon) | Head in the Clouds and Suntouch House in both 5K sizes and the [collection preview](previews/Carbon.jpg) |
 | [Decloak](#decloak) | Both PNGs, both MP4 loops and the [dynamic Owl wallpaper](live/Decloak.owl) |
 | [Dusk](#dusk) | Chongqing and Medellín in both sizes, all four MP4 loops and the [collection preview](previews/Dusk.jpg) |
-| [Night Bay](#night-bay) | All five PNGs, six MP4 loops and the [Night Bay](live/Night-Bay.owl) and [Near Shore](live/Near-Shore.owl) Owl wallpapers |
+| [Night Bay](#night-bay) | All five PNGs, six MP4 loops and the [Near Shore](live/Near-Shore.owl) Owl wallpaper |
 | [Seoul](#seoul) | All six PNGs, six MP4 loops and the complete [Omalauncher wallpaper](live/Seoul.owl) |
 | [Snow](#snow) | The Black Sun and Burbclave Kourier Run in both 5K sizes and the [collection preview](previews/Snow.jpg) |
 | [Sprawl Rain](#sprawl-rain) | All six PNGs, six MP4 loops, the [Omalauncher wallpaper](live/Sprawl-Rain.owl), the [scene preview](previews/Sprawl-Rain.jpg), and the city artwork and palette composition in the [theme preview](preview.png) |
