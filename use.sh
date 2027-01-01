@@ -131,7 +131,7 @@ if [[ "$PROFILE" == "mobile" && -d "$HOME/.config/omalauncher/widgets" ]]; then
   for owl in "$ROOT/live"/*.owl; do
     [[ -f "$owl" ]] || continue
     base="$(basename -- "$owl" .owl | tr '[:upper:]' '[:lower:]')"
-    [[ "$base" == "night-bay" ]] && target="wallpaper-everettian.owl" || target="wallpaper-$base.owl"
+    target="wallpaper-$base.owl"
     cp -f -- "$owl" "$HOME/.config/omalauncher/widgets/$target"
     OWL_COUNT=$((OWL_COUNT + 1))
   done

@@ -1,6 +1,6 @@
 # Everettian · Live wallpapers
 
-This folder holds the **12 Desktop and Ultrawide H.264 `.mp4` loops**, the **5 fold-aware Omalauncher `.owl` shaders**, and [`play.sh`](play.sh). Phone and foldable `.mp4` clips live in [`../mobile/`](../mobile/) alongside their matching stills.
+This folder holds the **12 Desktop and Ultrawide H.264 `.mp4` loops**, the **4 fold-aware Omalauncher `.owl` shaders**, and [`play.sh`](play.sh). Phone and foldable `.mp4` clips live in [`../mobile/`](../mobile/) alongside their matching stills.
 
 ## Quick start by platform
 
@@ -14,7 +14,7 @@ This folder holds the **12 Desktop and Ultrawide H.264 `.mp4` loops**, the **5 f
   bash ~/.config/omarchy/themes/everettian/use.sh ultrawide --live
   bash ~/.config/omarchy/themes/everettian/use.sh ultrawide --all
   ```
-- **Omalauncher (Android 13+ / Owl 32)** — Install all 5 fold-aware `.owl` live wallpapers into `~/.config/omalauncher/widgets/` and stage phone stills into `backgrounds/`:
+- **Omalauncher (Android 13+ / Owl 32)** — Install all 4 fold-aware `.owl` live wallpapers into `~/.config/omalauncher/widgets/` and stage phone stills into `backgrounds/`:
   ```sh
   bash ~/.config/omarchy/themes/everettian/use.sh mobile
   ```
@@ -62,7 +62,7 @@ Silent H.264 loops at 20 fps with 2D planar bay reflections. The 36-second versi
 | Fold8 unfolded · portrait | — | [1448×1918 MP4](../mobile/night-bay/Night-Bay-Unfolded-14s.mp4) |
 | Fold8 unfolded · landscape | [1448×1086 MP4](../mobile/night-bay/Night-Bay-Unfolded-Landscape-36s.mp4) | — |
 
-- **Omalauncher**: Copy [Night-Bay.owl](Night-Bay.owl) or [Near-Shore.owl](Near-Shore.owl) (raised shoreline) to `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`), then choose **Everettian Night Bay** or **Everettian • Near Shore** in **Settings → Style → Wallpaper**. Both switch automatically between narrow cover and wider unfolded screens and pause in battery saver mode. To disable the glitch in `Night-Bay.owl`, replace `float tick = floor((mod(time,48.)-19.-seed(cycle)*21.)*20.);` with `float tick = -1.;`.
+- **Omalauncher**: Save [Near-Shore.owl](Near-Shore.owl) in `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`) and choose **Everettian • Near Shore** in **Settings → Style → Wallpaper**. Uses a raised shoreline with rotation-aware framing across narrow cover and wider unfolded screens and pauses in battery saver mode.
 - **Phone Gallery**: Open the matching 14-second clip in [`../mobile/night-bay/`](../mobile/night-bay/) and choose **Set as wallpaper** where supported.
 
 ## Seoul
@@ -112,7 +112,7 @@ Stop with `Ctrl+C`. [`play.sh`](play.sh) runs in the foreground and leaves start
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Carbon](../previews/Carbon.jpg), [Dusk](../previews/Dusk.jpg), [Snow](../previews/Snow.jpg) and [Sprawl Rain](../previews/Sprawl-Rain.jpg) previews, and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Carbon](../previews/Carbon.jpg), [Dusk](../previews/Dusk.jpg), [Snow](../previews/Snow.jpg) and [Sprawl Rain](../previews/Sprawl-Rain.jpg) previews, and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
 When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews, and [literary inspiration and third-party rights](../README.md#literary-inspiration-and-third-party-rights) for attribution covering literary inspirations (*Altered Carbon*, *Snow Crash*, and *Neuromancer*).
 
