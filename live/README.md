@@ -1,98 +1,119 @@
 # Everettian · Live wallpapers
 
+This folder holds the **12 Desktop and Ultrawide H.264 `.mp4` loops**, the **5 fold-aware Omalauncher `.owl` shaders**, and [`play.sh`](play.sh). Phone and foldable `.mp4` clips live in [`../mobile/`](../mobile/) alongside their matching stills.
+
+## Quick start by platform
+
+- **Omarchy Desktop (`16:9` / `16:10`, 4K/5K)** — Omarchy’s background engine (`owe`) plays `.mp4` loops natively out of `backgrounds/`. Stage the 6 Desktop loops (or `--all` to combine loops with the 8 static-only scenes) and cycle with `omarchy theme bg next`:
+  ```sh
+  bash ~/.config/omarchy/themes/everettian/use.sh desktop --live
+  bash ~/.config/omarchy/themes/everettian/use.sh desktop --all
+  ```
+- **Omarchy Ultrawide (`21:9`, `3440×1440`)** — Stage the 6 Ultrawide loops (or `--all` to include the 5K2K Carbon and Snow stills):
+  ```sh
+  bash ~/.config/omarchy/themes/everettian/use.sh ultrawide --live
+  bash ~/.config/omarchy/themes/everettian/use.sh ultrawide --all
+  ```
+- **Omalauncher (Android 13+ / Owl 32)** — Install all 5 fold-aware `.owl` live wallpapers into `~/.config/omalauncher/widgets/` and stage phone stills into `backgrounds/`:
+  ```sh
+  bash ~/.config/omarchy/themes/everettian/use.sh mobile
+  ```
+  Then open **Settings → Style → Wallpaper** and pick any **Everettian** live wallpaper for Home or Lock screen.
+- **Other Wayland desktops (`mpvpaper`)** — Run [`play.sh`](play.sh) from this folder (pass a monitor name like `DP-1` or omit it for all outputs; legacy short names continue to work):
+  ```sh
+  bash play.sh Night-Bay-Desktop
+  bash play.sh Night-Bay-Ultrawide DP-1
+  ```
+
+---
+
 ## Decloak
 
-Download [Desktop · 1920×1200](Decloak.mp4) or [Ultrawide · 3440×1440](Decloak-Wide.mp4). Both are silent 10-second H.264 loops at 20 fps. [Matching static wallpapers](../README.md#decloak) show the opening frame.
+Silent 10-second H.264 loops at 20 fps. [Matching static wallpapers](../README.md#decloak) show the opening frame.
 
-On Wayland with mpvpaper installed, run one of these commands from this folder. Replace `DP-1` with your monitor name or omit it to use all outputs.
+| Display | Live |
+| --- | --- |
+| Desktop | [1920×1200 MP4](Decloak-Desktop.mp4) |
+| Ultrawide | [3440×1440 MP4](Decloak-Ultrawide.mp4) |
 
-```sh
-bash play.sh Decloak
-bash play.sh Decloak-Wide DP-1
-```
-
-On Android 13 or later with Owl 32, copy [Decloak.owl](Decloak.owl) to `~/.config/omalauncher/widgets/`. In **Settings → Style → Wallpaper**, choose Home or Lock screen and select **Everettian • Decloak**. The shader runs at 24 fps and holds the wordmark still in battery saver mode.
+- **Wayland (`mpvpaper`)**: `bash play.sh Decloak-Desktop` or `bash play.sh Decloak-Ultrawide DP-1` (legacy `Decloak` and `Decloak-Wide` also work).
+- **Omalauncher**: Copy [Decloak.owl](Decloak.owl) to `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`) and select **Everettian • Decloak** in **Settings → Style → Wallpaper**. Runs at 24 fps and holds still in battery saver mode.
 
 ## Dusk
 
-The four silent Dusk loops run for 24 seconds at 20 fps. [Preview both cities and download the stills](../README.md#dusk).
+Silent 24-second H.264 loops at 20 fps. [Preview both cities and download the stills](../README.md#dusk).
 
-| Scene | Desktop · 1920×1200 | Ultrawide · 3440×1440 |
+| Scene | Desktop | Ultrawide |
 | --- | --- | --- |
-| Chongqing | [Dusk-Chongqing.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Dusk-Chongqing.mp4) | [Dusk-Chongqing-Wide.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Dusk-Chongqing-Wide.mp4) |
-| Medellín | [Dusk-Medellin.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Dusk-Medellin.mp4) | [Dusk-Medellin-Wide.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Dusk-Medellin-Wide.mp4) |
+| Chongqing | [1920×1200 MP4](Dusk-Chongqing-Desktop.mp4) | [3440×1440 MP4](Dusk-Chongqing-Ultrawide.mp4) |
+| Medellín | [1920×1200 MP4](Dusk-Medellin-Desktop.mp4) | [3440×1440 MP4](Dusk-Medellin-Ultrawide.mp4) |
 
-From this folder, use the [desktop helper](#desktop) with the filename without its extension. For example, run `bash play.sh Dusk-Chongqing` or `bash play.sh Dusk-Medellin-Wide DP-1`.
+- **Wayland (`mpvpaper`)**: `bash play.sh Dusk-Chongqing-Desktop` or `bash play.sh Dusk-Medellin-Ultrawide DP-1` (legacy `Dusk-Chongqing`, `Dusk-Chongqing-Wide`, `Dusk-Medellin`, and `Dusk-Medellin-Wide` also work).
 
 ## Night Bay
 
-Copy [Night-Bay.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay.owl) to `~/.config/omalauncher/widgets/`. Open **Settings → Style → Wallpaper** in Omalauncher, select Home or Lock screen, and choose **Everettian Night Bay**. Use the button below the pictures if Android asks you to enable the launcher wallpaper. The shader requires Owl 32 and Android 13 or later.
+Silent H.264 loops at 20 fps with 2D planar bay reflections. The 36-second versions have three meteor passes and one split-second wordmark glitch near 21 seconds; the 14-second phone clips have two meteor passes and one glitch near 7 seconds. [Preview Night Bay and download the stills](../README.md#night-bay).
 
-The live version uses the cover artwork for narrow screens and the open artwork for wider screens. Battery saver freezes the animation. Meteor passes vary and the lettering briefly slips once per 48-second cycle. To disable the glitch, replace “float tick = floor((mod(time,48.)-19.-seed(cycle)*21.)*20.);” with “float tick = -1.;” in the owl file.
-
-### Night Bay video files
-
-All are silent H.264 loops at 20 fps. The 36-second versions have three meteor passes and one split-second glitch near 21 seconds. The 14-second versions have two passes and one glitch near 7 seconds.
-
-| Video | Size | Use |
+| Display | Live · 36 s | Live · 14 s |
 | --- | --- | --- |
-| [Night-Bay-Desktop.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay-Desktop.mp4) | 1920 × 1200 | Standard screen |
-| [Night-Bay-Ultrawide.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay-Ultrawide.mp4) | 3440 × 1440 | Wide monitor |
-| [Night-Bay-Cover.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay-Cover.mp4) | 996 × 1576 | Phone cover |
-| [Night-Bay-Unfolded.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay-Unfolded.mp4) | 1448 × 1086 | Open Fold in landscape |
-| [Night-Bay-Cover-14s.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay-Cover-14s.mp4) | 996 × 1576 | Short cover clip |
-| [Night-Bay-Unfolded-14s.mp4](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Night-Bay-Unfolded-14s.mp4) | 1448 × 1918 | Open Fold upright |
+| Desktop | [1920×1200 MP4](Night-Bay-Desktop.mp4) | — |
+| Ultrawide | [3440×1440 MP4](Night-Bay-Ultrawide.mp4) | — |
+| Fold8 cover | [996×1576 MP4](../mobile/night-bay/Night-Bay-Cover-36s.mp4) | [996×1576 MP4](../mobile/night-bay/Night-Bay-Cover-14s.mp4) |
+| Fold8 unfolded · portrait | — | [1448×1918 MP4](../mobile/night-bay/Night-Bay-Unfolded-14s.mp4) |
+| Fold8 unfolded · landscape | [1448×1086 MP4](../mobile/night-bay/Night-Bay-Unfolded-Landscape-36s.mp4) | — |
 
-For a phone video picker, open the matching 14-second clip in Gallery and look for Set as wallpaper in the menu. Available destinations vary by device. Use the Owl version for automatic switching.
+- **Omalauncher**: Copy [Night-Bay.owl](Night-Bay.owl) or [Near-Shore.owl](Near-Shore.owl) (raised shoreline) to `~/.config/omalauncher/widgets/` (or run `bash ../use.sh mobile`), then choose **Everettian Night Bay** or **Everettian • Near Shore** in **Settings → Style → Wallpaper**. Both switch automatically between narrow cover and wider unfolded screens and pause in battery saver mode. To disable the glitch in `Night-Bay.owl`, replace `float tick = floor((mod(time,48.)-19.-seed(cycle)*21.)*20.);` with `float tick = -1.;`.
+- **Phone Gallery**: Open the matching 14-second clip in [`../mobile/night-bay/`](../mobile/night-bay/) and choose **Set as wallpaper** where supported.
 
 ## Seoul
 
-[Preview Seoul and download all six stills and videos](../README.md#seoul). The silent H.264 loops run for 14 seconds at 20 fps.
+Silent 14-second H.264 loops at 20 fps. [Preview Seoul and download all six stills](../README.md#seoul).
 
-**Wayland** — With [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run one command from this folder. The first uses all outputs. For ultrawide, replace `DP-1` with your monitor name.
+| Display | Live |
+| --- | --- |
+| Desktop | [1920×1080 MP4](Seoul-Desktop.mp4) |
+| Ultrawide | [3440×1440 MP4](Seoul-Ultrawide.mp4) |
+| Fold8 cover | [1248×1972 MP4](../mobile/seoul/Seoul-Cover.mp4) |
+| Fold8 unfolded · portrait | [1386×1836 MP4](../mobile/seoul/Seoul-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [1836×1386 MP4](../mobile/seoul/Seoul-Unfolded-Landscape.mp4) |
+| Tall phone | [1080×2340 MP4](../mobile/seoul/Seoul-Tall.mp4) |
 
-```sh
-bash play.sh Seoul-Desktop
-bash play.sh Seoul-Ultrawide DP-1
-```
-
-**Omalauncher** — On Android 13 or later with Owl 32, save [Seoul.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Seoul.owl) in `~/.config/omalauncher/widgets/`. Under **Settings → Style → Wallpaper**, select **Everettian • Seoul** for Home or Lock screen. Confirm in Android if prompted. The scene reframes as you fold or rotate the phone. Battery saver pauses the animation with the wordmark visible.
-
-**Gallery** — For a fixed layout, open the [phone video](../mobile/seoul/) matching your display and choose **Set as wallpaper** if available.
+- **Wayland (`mpvpaper`)**: `bash play.sh Seoul-Desktop` or `bash play.sh Seoul-Ultrawide DP-1`.
+- **Omalauncher**: Save [Seoul.owl](Seoul.owl) in `~/.config/omalauncher/widgets/` and select **Everettian • Seoul** in **Settings → Style → Wallpaper**. Reframes automatically on fold or rotation and pauses with the wordmark visible in battery saver mode.
+- **Phone Gallery**: Open the matching clip in [`../mobile/seoul/`](../mobile/seoul/) and choose **Set as wallpaper**.
 
 ## Sprawl Rain
 
-[Preview the scene and download all six sizes](../README.md#sprawl-rain). The silent H.264 loops run at 40 fps. The [desktop](Sprawl-Rain.mp4) and [ultrawide](Sprawl-Rain-Wide.mp4) videos last 24 seconds. Each [phone video](../mobile/sprawl-rain/) lasts 14 seconds.
+Silent H.264 loops at 40 fps (24 seconds on Desktop and Ultrawide; 14 seconds on phone and foldable layouts). [Preview Sprawl Rain and download all six stills](../README.md#sprawl-rain).
 
-**Wayland** — With [mpvpaper](#desktop) installed, run one command from this folder. Replace `DP-1` with your monitor name.
+| Display | Live |
+| --- | --- |
+| Desktop | [1920×1080 MP4](Sprawl-Rain-Desktop.mp4) |
+| Ultrawide | [3440×1440 MP4](Sprawl-Rain-Ultrawide.mp4) |
+| Fold8 cover | [1248×1972 MP4](../mobile/sprawl-rain/Sprawl-Rain-Cover.mp4) |
+| Fold8 unfolded · portrait | [1386×1836 MP4](../mobile/sprawl-rain/Sprawl-Rain-Unfolded.mp4) |
+| Fold8 unfolded · landscape | [1836×1386 MP4](../mobile/sprawl-rain/Sprawl-Rain-Unfolded-Landscape.mp4) |
+| Tall phone | [1080×2340 MP4](../mobile/sprawl-rain/Sprawl-Rain-Tall.mp4) |
+
+- **Wayland (`mpvpaper`)**: `bash play.sh Sprawl-Rain-Desktop` or `bash play.sh Sprawl-Rain-Ultrawide DP-1` (legacy `Sprawl-Rain` and `Sprawl-Rain-Wide` also work).
+- **Omalauncher**: Save [Sprawl-Rain.owl](Sprawl-Rain.owl) in `~/.config/omalauncher/widgets/` and choose **Everettian • Sprawl Rain** under **Settings → Style → Wallpaper**.
+- **Phone Gallery**: Open the matching clip in [`../mobile/sprawl-rain/`](../mobile/sprawl-rain/) and choose **Set as wallpaper**.
+
+## Desktop (`mpvpaper`)
+
+In any standalone video wallpaper player, import the matching `.mp4` from `live/`, enable loop, and use fit to preserve the whole artwork. On a Wayland desktop with [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run from `live/`:
 
 ```sh
-bash play.sh Sprawl-Rain-Desktop
-bash play.sh Sprawl-Rain-Ultrawide DP-1
+bash play.sh Night-Bay-Desktop
+bash play.sh Night-Bay-Ultrawide DP-1
 ```
 
-The original names `Sprawl-Rain` and `Sprawl-Rain-Wide` still work.
-
-**Omalauncher** — On Android 13 or later with Owl 32, save [Sprawl-Rain.owl](https://raw.githubusercontent.com/tlubowe/omarchy-everettian-theme/main/live/Sprawl-Rain.owl) in `~/.config/omalauncher/widgets/`. Choose **Everettian • Sprawl Rain** under **Settings → Style → Wallpaper** for Home or Lock screen and confirm in Android if prompted. The wallpaper adapts to folding and rotation. Battery saver pauses the scene with the lettering visible.
-
-**Gallery** — Choose a cover, portrait, landscape or tall [phone clip](../mobile/sprawl-rain/) and use **Set as wallpaper** where supported.
-
-## Desktop
-
-Open the `live` folder in the downloaded theme. In a video wallpaper player, import the matching MP4, choose loop, and use fit to preserve the whole artwork. On a compatible Wayland desktop with [mpvpaper](https://github.com/GhostNaN/mpvpaper) installed, run from this folder
-
-    bash play.sh Night-Bay-Desktop
-
-or, to target one monitor, replace DP-1 with its output name
-
-    bash play.sh Night-Bay-Ultrawide DP-1
-
-Stop with Ctrl+C. The helper runs in the foreground and leaves startup settings alone. If another wallpaper program covers it, pause that program first.
+Stop with `Ctrl+C`. [`play.sh`](play.sh) runs in the foreground and leaves startup settings untouched.
 
 ## Credits and license
 
-[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Sprawl Rain](Sprawl-Rain.jpg) and [Dusk](Dusk.jpg) previews and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
+[tlubowe](https://github.com/tlubowe) licenses all 24 MP4 loops, the [Carbon](../previews/Carbon.jpg), [Dusk](../previews/Dusk.jpg), [Snow](../previews/Snow.jpg) and [Sprawl Rain](../previews/Sprawl-Rain.jpg) previews, and the complete [Sprawl Rain](Sprawl-Rain.owl), [Seoul](Seoul.owl), [Decloak](Decloak.owl), [Night Bay](Night-Bay.owl) and [Near Shore](Near-Shore.owl) Owl wallpapers under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds.
 
-When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews, and [literary inspiration and third-party rights](../README.md#literary-inspiration-and-third-party-rights) for attribution covering Sprawl Rain’s inspiration from William Gibson’s *Neuromancer* (1984).
+When sharing, credit tlubowe, link to the source and license, and describe any changes. See the [artwork license and sample credit](../README.md#artwork-license) for the matching stills and previews, and [literary inspiration and third-party rights](../README.md#literary-inspiration-and-third-party-rights) for attribution covering literary inspirations (*Altered Carbon*, *Snow Crash*, and *Neuromancer*).
 
-The [playback helper](play.sh) and documentation use the [MIT license](../LICENSE).
+The [profile](../use.sh) and [playback](play.sh) helpers and documentation use the [MIT license](../LICENSE).
