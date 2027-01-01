@@ -109,7 +109,7 @@ Two 5K scenes inspired by Neal Stephenson’s novel *Snow Crash* (1992), painted
 
 ![Six pedestrians on a rain-slick walkway under the red Everettian wordmark](live/Sprawl-Rain.jpg)
 
-Inspired by the rain-drenched megacity of William Gibson’s novel *Neuromancer* (1984), clear umbrellas catch the city lights along an elevated promenade. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The original Night Bay lettering flashes briefly as the crowd passes.
+Inspired by the rain-drenched megacity of William Gibson’s novel *Neuromancer* (1984), clear umbrellas catch the city lights along an elevated promenade. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The original Everettian lettering flashes briefly as the crowd passes.
 
 | Display | Static | Live |
 | --- | --- | --- |
