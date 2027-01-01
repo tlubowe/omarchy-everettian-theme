@@ -145,7 +145,7 @@ The license covers each complete Owl wallpaper, including its embedded artwork a
 
 > [Everettian Decloak](https://github.com/tlubowe/omarchy-everettian-theme#decloak) by [tlubowe](https://github.com/tlubowe), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The [MIT license](LICENSE) covers the palette, documentation and [playback helper](live/play.sh). Neither project license covers the [two third-party 5K wallpapers](#5k-wallpapers-and-artist-credits) or the [NASA photographs](#credits-and-reuse).
+The [MIT license](LICENSE) covers the palette, documentation and [playback helper](live/play.sh). Neither project license covers the [third-party 5K wallpapers or NASA photographs](#third-party-credits-and-reuse).
 
 ### Literary inspiration and third-party rights
 
@@ -157,16 +157,21 @@ The [Carbon](#carbon), [Snow](#snow) and [Sprawl Rain](#sprawl-rain) collections
 
 In accordance with [CC BY 4.0 Sections 2(a)(1) and 2(b)](https://creativecommons.org/licenses/by/4.0/legalcode#s2a1), the Creative Commons license applies solely to [tlubowe](https://github.com/tlubowe)’s original visual compositions, pixel artwork, shaders and Everettian artistic expression, to the extent of the rights tlubowe holds. It does not grant any copyright, trademark, adaptation, character or publicity rights in the underlying literary works, titles, characters or fictional locations held by third parties. These works are independent, unofficial homages and are not affiliated with, sponsored by or endorsed by William Gibson, Richard K. Morgan, Neal Stephenson, their publishers or any adaptation licensees.
 
-## 5K wallpapers and artist credits
+<a id="5k-wallpapers-and-artist-credits"></a>
+<a id="credits-and-reuse"></a>
 
-Both third-party 5120×2880 wallpapers below are credited to their respective creators. Rights remain with those creators. The theme’s MIT and CC BY 4.0 licenses exclude these two works, and no separate redistribution license has been verified.
+## Third-party credits and reuse
 
-| Artwork | Artist | Source |
-| --- | --- | --- |
-| [Lucy Cyberpunk Edgerunners White and Dangerous](backgrounds/lucy-edgerunners.jpg) | [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/) | [HDQwalls · Lucy](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) |
-| [Nightfall Drive Cyberpunk Porsche](backgrounds/nightfall-porsche.jpg) | [James Qiu](https://www.behance.net/93956765293d4) | [HDQwalls · Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) |
+The four third-party backgrounds below are excluded from the repository’s [MIT](LICENSE) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licenses and are credited to their respective creators and sources.
 
-The Porsche wallpaper is a 16:9 version of James Qiu’s artwork.
+| Wallpaper | Creator / Credit | Source | Rights and reuse |
+| --- | --- | --- | --- |
+| [Lucy Cyberpunk Edgerunners White and Dangerous](backgrounds/lucy-edgerunners.jpg) · 5120×2880 | [nkstudiodigital](https://www.deviantart.com/nkstudiodigital/) | [HDQwalls · Lucy](https://hdqwalls.com/wallpaper/5120x2880/lucy-cyberpunk-edgerunners-white-and-dangerous) | Rights remain with creator; no separate redistribution license verified |
+| [Nightfall Drive Cyberpunk Porsche](backgrounds/nightfall-porsche.jpg) · 5120×2880 | [James Qiu](https://www.behance.net/93956765293d4) | [HDQwalls · Porsche](https://hdqwalls.com/nightfall-drive-cyberpunk-porsche-wallpaper) | 16:9 version of James Qiu’s artwork; rights remain with creator; no separate redistribution license verified |
+| [Tokyo Bay](backgrounds/tokyo-bay.jpg) · March 15, 2020 | NASA / ISS Expedition 62 | [NASA · iss062e096115](https://images.nasa.gov/details/iss062e096115) | U.S. public domain; see [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
+| [Japan at Night](backgrounds/japan-at-night.jpg) · Tokyo, Nagoya and Osaka, Nov 8, 2022 | NASA / ISS Expedition 68 | [NASA · iss068e021122](https://images.nasa.gov/details/iss068e021122) | U.S. public domain; see [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) |
+
+NASA imagery is generally in the public domain in the United States; NASA does not endorse this project.
 
 ## Palette
 
@@ -180,10 +185,3 @@ The [theme file](colors.toml) sets the background to `#0a0912`, foreground to `#
 | Cyan | `#2dd4bf` | `#5eead4` |
 | Blue | `#7cc4fa` | `#a8dbff` |
 | Magenta | `#8b7cf7` | `#b4a7ff` |
-
-## Credits and reuse
-
-The photographs [Tokyo Bay](backgrounds/tokyo-bay.jpg) and [Japan at Night](backgrounds/japan-at-night.jpg) are courtesy of NASA. NASA imagery is generally in the public domain in the United States. See [NASA’s media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) for reuse and attribution. NASA does not endorse this project.
-
-- [Tokyo Bay, March 15, 2020](https://images.nasa.gov/details/iss062e096115) · NASA / ISS Expedition 62
-- [Tokyo, Nagoya and Osaka, November 8, 2022](https://images.nasa.gov/details/iss068e021122) · NASA / ISS Expedition 68
