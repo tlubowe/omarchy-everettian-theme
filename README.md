@@ -63,7 +63,7 @@ In Chongqing, a train glides into an apartment tower as sunset ripples across th
 | Chongqing | [1920×1200 PNG](backgrounds/dusk-chongqing.png) · [1920×1200 MP4](live/Dusk-Chongqing-Desktop.mp4) | [3440×1440 PNG](ultrawide/dusk-chongqing-ultrawide.png) · [3440×1440 MP4](live/Dusk-Chongqing-Ultrawide.mp4) |
 | Medellín | [1920×1200 PNG](backgrounds/dusk-medellin.png) · [1920×1200 MP4](live/Dusk-Medellin-Desktop.mp4) | [3440×1440 PNG](ultrawide/dusk-medellin-ultrawide.png) · [3440×1440 MP4](live/Dusk-Medellin-Ultrawide.mp4) |
 
-Both [24-second loops](live/README.md#dusk) adapt the [Night Bay](#night-bay) wordmark by tlubowe.
+Both [24-second loops](live/README.md#dusk) adapt the Everettian wordmark by tlubowe.
 
 ## Night Bay
 
@@ -100,7 +100,7 @@ The sky-blue wordmark breaks into falling pixels, disappears and rebuilds from l
 
 [Set up the 14-second loops or the fold-aware Omalauncher wallpaper](live/README.md#seoul) ([Seoul.owl](live/Seoul.owl)).
 
-Seoul adapts [Night Bay’s pixel wordmark](#night-bay) in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Seoul adapts the Everettian wordmark in Everettian blue (`#7cc4fa`). [tlubowe](https://github.com/tlubowe) licenses the Seoul collection under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Snow
 
@@ -132,7 +132,7 @@ Inspired by the rain-drenched megacity of William Gibson’s novel *Neuromancer*
 
 [Set up the loops or the fold-aware Omalauncher wallpaper](live/README.md#sprawl-rain) ([Sprawl-Rain.owl](live/Sprawl-Rain.owl)). The desktop and ultrawide loops last 24 seconds and the phone loops last 14 seconds, all at 40 fps.
 
-Sprawl Rain adapts [Night Bay’s pixel wordmark](#night-bay) in red with small edge corrections on the R and N. [tlubowe](https://github.com/tlubowe) licenses the original visual artwork and animation in Sprawl Rain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. *Neuromancer* and its referenced *Sprawl* setting and concepts belong to William Gibson and their respective rightsholders ([see literary inspiration and third-party rights](#literary-inspiration-and-third-party-rights)).
+Sprawl Rain adapts the Everettian wordmark in red with small edge corrections on the R and N. [tlubowe](https://github.com/tlubowe) licenses the original visual artwork and animation in Sprawl Rain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) to the extent of the rights tlubowe holds. *Neuromancer* and its referenced *Sprawl* setting and concepts belong to William Gibson and their respective rightsholders ([see literary inspiration and third-party rights](#literary-inspiration-and-third-party-rights)).
 
 <a id="dusk-license"></a>
 <a id="night-bay-license"></a>
