@@ -93,7 +93,7 @@ Shooting stars cross the skyline as city lights and hilltop Tokyo Tower ripple a
 
 ![Six pedestrians on a rain-slick walkway under the synthwave-pink Everettian wordmark](previews/Rain.jpg)
 
-Inspired by the rain-drenched megacity of William Gibson’s novel *Neuromancer* (1984), clear umbrellas catch neon synthwave-pink and cyan city lights along a rain-slick elevated promenade. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The Everettian lettering flashes briefly as the crowd passes.
+Inspired by the rain-drenched megacity of William Gibson’s novel *Neuromancer* (1984), clear umbrellas catch neon synthwave-pink and cyan city lights along a rain-slick elevated promenade while a high-speed suspended monorail and crossing lanes of hover traffic cut past neon towers in the misty skyline. Look for the walker in a conical rain hat and the glint of an ocular implant under a dark umbrella. The Everettian lettering flashes briefly as the crowd passes.
 
 | Display | Static | Companion Loop |
 | --- | --- | --- |

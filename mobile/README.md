@@ -15,7 +15,7 @@ All three display profiles follow the exact same companion-loop layout:
   Then open **Settings → Style → Wallpaper** and pick any **Everettian** live wallpaper for Home or Lock screen:
   - [`owl/Decloak.owl`](owl/Decloak.owl) — **Everettian • Decloak** (24 fps ASCII dissolve & pixel rebuild; pauses on battery saver)
   - [`owl/Near-Shore.owl`](owl/Near-Shore.owl) — **Everettian • Near Shore** (20 fps Night Bay with raised shoreline, 2D planar water reflections, and fold/rotation-aware framing)
-  - [`owl/Rain.owl`](owl/Rain.owl) — **Everettian • Rain** (40 fps rain-slick promenade, neon synthwave-pink reflections, glowing umbrellas, and brief lettering glitch)
+  - [`owl/Rain.owl`](owl/Rain.owl) — **Everettian • Rain** (40 fps rain-slick promenade, neon synthwave-pink reflections, speeding suspended monorail, crossing hover traffic, glowing umbrellas, and brief lettering glitch)
   - [`owl/Seoul.owl`](owl/Seoul.owl) — **Everettian • Seoul** (20 fps Han River bridge traffic, shimmering reflections, and falling-pixel wordmark; reframes on fold/rotation)
 
 - **Phone Gallery (Android / iOS)** — Download the matching clip from [`loops/`](loops/) (such as `night-bay-cover.mp4`, `rain-unfolded.mp4`, or `seoul-tall.mp4`) and select **Set as wallpaper** in your gallery app.
