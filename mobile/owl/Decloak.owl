@@ -1,0 +1,79 @@
+wallpaper "Everettian • Decloak" {
+  asset atlas = base64"iVBORw0KGgoAAAANSUhEUgAAAJAAAAAkCAAAAABDduwHAAABfElEQVRYw+1Y27KDIAzMOv7/L+95KIYlIHirtp2T6TAmaAKbGxQ0JxjNsHBMgjx7hoNq9UdnsniyD6ObF0Qr0AuMQGYVoqzmTi0DTTc585TLGFBBDdGnxxBkF/s9RnKVa1MN0XSzx4CGm5RmrgZ4SIJBrTlIoBE9hOCpid+vQ2mXfZ/NGAVdFDh410AYfTa3XrjO3B0uG2TJhnrdS49vaK7DADkM0SZ9u+rQ9rluh62LT99lGFl4A0QfHEM/QSxPNmye/HonInbC8dxRKzxy13dt6WSkWfrRjEYmNp9p0sBlMJcF1FyVyElXULzMxkSapA40VVrMqqPEdDnEBamMpcvUrvSygDjWmyBew4GcbkYOm+VjFgsQ43mRyH0er2HUvdurIsIFaK3eqS/p37C4JlBDyGj6VGVd4QOqDcrLZKmV2w7r+/NxrP3rqhzriPMcfmCrk6RBrCA5RLn1nnVJH2A0SZHfjtFUZieWfPT8wO0I5b4Q/hF4Job+aUR/YqkTjhqies4AAAAASUVORK5CYII="
+  meta { owl: 32; version: "1.1.0"; description: "Mint lettering dissolves into ASCII rain and returns pixel by pixel." }
+  source modes = android.modes
+  background: #140b24
+  fps: modes.saver ? 0 : 24
+  Shader {
+    fill: true
+    fallback: #140b24
+    uniforms: { glyphs: atlas, still: modes.saver ? 1 : 0 }
+    code: """
+      uniform shader glyphs;
+      uniform float still;
+      float noiseAt(float n) { return fract(sin(n*17.43+1.27)*3741.3); }
+      half4 main(float2 p) {
+        float scalePx = max(1.,floor(min(size.x/212.,size.y/175.)));
+        float markPx = max(1.,floor(scalePx*174./137.+.5));
+        float2 center = floor(size*.5);
+        float2 q = floor((p-center)/scalePx)+float2(96.,19.);
+        float t = still>.5 ? 0. : mod(time,10.);
+        float3 bg = float3(.078,.043,.141);
+        float3 mint = float3(.369,.918,.831);
+        float3 c = bg;
+        float col = floor(q.x/3.);
+        float age = t-2.2-noiseAt(col)*1.48;
+        float2 m0 = float2(floor(size.x*.5-68.5*markPx),center.y+6.*scalePx-19.*markPx);
+        float2 m = floor((p-m0)/markPx);
+        if(m.x>=0. && m.x<137. && m.y>=0. && m.y<19.) {
+          float ink = glyphs.eval((m+.5)/float2(144.,36.)).r;
+          float colM = floor((floor((m0.x+(m.x+.5)*markPx-center.x)/scalePx)+96.)/3.);
+          float ageM = t-2.2-noiseAt(colM)*1.48;
+          float h = noiseAt(m.x+139.*m.y);
+          float reveal = t-7.13-1.48*m.x/137.-.61*h-.20*m.y/19.;
+          float life = ageM-.195-.30*(18.-m.y)/18.-.17*h;
+          float3 face = mix(float3(.69,.99,.91),mint,smoothstep(0.,15.,m.y+1.));
+          if(m.y>=11.) face = float3(.23,.76,.69);
+          if(life<0. || reveal>0.) {
+            float shine = 1.-smoothstep(0.,.21,min(abs(life),abs(reveal)));
+            c=mix(bg,mix(face,float3(.94,1.,1.),shine),ink);
+          } else if(reveal>-.4 && h>.57) {
+            c=mix(bg,float3(.55,.49,.97),ink*h);
+          }
+        }
+        float2 t0 = float2(floor(size.x*.5-68.5*scalePx),center.y+12.*scalePx);
+        float2 tq = floor((p-t0)/scalePx);
+        if(tq.x>=0. && tq.x<137. && tq.y>=0. && tq.y<8.) {
+          float ink = glyphs.eval((float2(tq.x,tq.y+20.)+.5)/float2(144.,36.)).r;
+          float h = noiseAt(tq.x+193.*(tq.y+31.));
+          float reveal = t-7.05-1.64*(tq.x+27.5)/192.-.61*h-.32*(tq.y+31.)/40.;
+          float life = age-.013*(8.-tq.y)-.17*h;
+          float3 face = float3(.64,.86,.84);
+          if(life<0. || reveal>0.) {
+            float shine = 1.-smoothstep(0.,.21,min(abs(life),abs(reveal)));
+            c=mix(bg,mix(face,float3(.94,1.,1.),shine),ink);
+          } else if(reveal>-.4 && h>.57) {
+            c=mix(bg,float3(.55,.49,.97),ink*h);
+          }
+        }
+        // Each stream starts in the title and accelerates down the display.
+        if(age>0. && age<2.7 && abs((col*3.+1.5-96.)*scalePx)<68.5*markPx) {
+          float u=age/2.7;
+          float head=9.+13.*noiseAt(col+78.)+u*u*(size.y*.5/scalePx+175.);
+          float trail=head-q.y;
+          float len=34.+84.*noiseAt(col+29.);
+          if(trail>=0. && trail<len && q.y>1.) {
+            float row=floor(trail/6.);
+            float id=floor(8.*noiseAt(col*71.+row*13.+floor(t*9.)));
+            float2 cell=float2(mod(q.x,3.),mod(-floor(trail),6.));
+            float mark=cell.y<5. ? glyphs.eval((float2(id*6.,29.)+floor(cell)+.5)/float2(144.,36.)).r : 0.;
+            float3 rain=mix(mint,float3(.48,.32,.92),smoothstep(.08,.78,trail/len));
+            if(row==0.) rain=float3(.87,1.,.95);
+            c=mix(c,rain,mark*(1.-trail/len)*smoothstep(0.,.34,age));
+          }
+        }
+        return half4(c,1.);
+      }
+    """
+  }
+}
